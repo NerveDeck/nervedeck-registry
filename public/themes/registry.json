@@ -1,3 +1,204 @@
 {
-  "themes": []
+  "tag": "v2026.12.04-1023",
+  "themes": [
+    {
+      "id": "analog",
+      "name": "Analog",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/analog.zip",
+      "sha256": "470fe4b50ff52371665b8674623004a27075658319cd9497d5ca9f0ddd850960",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/analog.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/analog.phone.json",
+        "sha256": "b66820350382c36693d8c9fa9be89000e063f59ec023bfb6e3f140cfa978dd1c"
+      }
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/aurora.zip",
+      "sha256": "3cf0d32d6a5fc10007c79c5e2491b042c6b65d737bb111e70e84b672ceeb5752",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/aurora.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/aurora.phone.json",
+        "sha256": "fa0e843fea3526fec8b75835621bf6720d765b71f8b9f14e71d225c6b394370b"
+      }
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/bloom.zip",
+      "sha256": "63dc6fd056aef85d51bf0190b205874f41e3de1f2cf06f9370e26cbff2e859a0",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/bloom.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/bloom.phone.json",
+        "sha256": "d27ca4f1f43e394be0ce4544edbf1da0068c979d389ba77d9bab14a936f1c99a"
+      }
+    },
+    {
+      "id": "contrast",
+      "name": "Contrast",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/contrast.zip",
+      "sha256": "9d6adaae69ab7582f9d20677fccfb56fe29e41713757a83b1f542e8faf8f3853",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/contrast.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/contrast.phone.json",
+        "sha256": "852a2cc2fd3dea9af6fcea823176ed7d861a286772ccc441e8b79a66889f04c0"
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/ember.zip",
+      "sha256": "df9d87b4a9702f4372acb2cb0dc6fb738d55e55fc83f6ecbf2073696924d41b4",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/ember.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/ember.phone.json",
+        "sha256": "f3f795ba7e19b740db4b819fbbbac36c17504b0f31750500520f1806d6fb81a6"
+      }
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/graphite.zip",
+      "sha256": "254a975b343a663e06137e5df8841f2192beca178dce78d6329de92c8d807ed9",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/graphite.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/graphite.phone.json",
+        "sha256": "9a1ad1ec83c9b6ef471113322e3241c4d2f08bd38655d656a1bfdfdae424ae8a"
+      }
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "author": "NerveDeck",
+      "version": "1.3.0",
+      "engine": 2,
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/halo.zip",
+      "sha256": "d5fbd0c064876fdb4eef57d8d4cc19a1c240d1cc269ce0645ac88ef47b7e7bf5",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/halo.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/halo.phone.json",
+        "sha256": "80cf4e01d69eeed61d3a665764b1a0c1d5cb339bd6e2031495837c34d85e73f8"
+      }
+    },
+    {
+      "id": "lagoon",
+      "name": "Lagoon",
+      "author": "NerveDeck",
+      "version": "1.3.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/lagoon.zip",
+      "sha256": "2148561620d3564400802e490dec2d7e12c15f8c12db381a362d0c5bef11c35d",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/lagoon.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/lagoon.phone.json",
+        "sha256": "6ea5ea2a56c469a183821862d2c3334e0d734622d1ef60d1c6b8511bbf6f5e3f"
+      }
+    },
+    {
+      "id": "lucid",
+      "name": "Lucid",
+      "author": "NerveDeck",
+      "version": "1.3.0",
+      "engine": 2,
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/lucid.zip",
+      "sha256": "4a59db44b9e96a85b6660f99083a0b5934dc3c38bfff21396a96039f72753162",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/lucid.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/lucid.phone.json",
+        "sha256": "188acd8806c81b04e5d90d5e65eaa6358e4edc936daa06ecac561df7ef61db35"
+      }
+    },
+    {
+      "id": "neon-grid",
+      "name": "Neon Grid",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/neon-grid.zip",
+      "sha256": "d27f69f885f0d16c41403b11ee735fa9b0614d092856a56f7d16b1e4e233d91f",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/neon-grid.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/neon-grid.phone.json",
+        "sha256": "62891d50675601404c6bb6cd08efd42b63a44e022061cce3274d7be2ae6c1f93"
+      }
+    },
+    {
+      "id": "pane",
+      "name": "Pane",
+      "author": "NerveDeck",
+      "version": "1.3.0",
+      "engine": 2,
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/pane.zip",
+      "sha256": "4613200b2229a347781775e0fb35e5ae03edbe688a257b521a6761165b31ad99",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/pane.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/pane.phone.json",
+        "sha256": "97574be11f201f781e2f7e957d5fac35c1bc0bce2e51a1177751d84027817d56"
+      }
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/paper.zip",
+      "sha256": "10f8541dd6d85fcb0860cd38bb6fc3a3881178a3ee3a7639dcc8510c261ba6cd",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/paper.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/paper.phone.json",
+        "sha256": "77ae9eef4f7331762d242fa419fe422a03b04dbdb4a1e13dd1918a1db05aa38d"
+      }
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/phosphor.zip",
+      "sha256": "61a7f329c872a887e1ea50419f6be2818eda1a98cd9313dd8244f7a6246a6f84",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/phosphor.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/phosphor.phone.json",
+        "sha256": "39a611b253a3f209888cc850db60d9ed68e1bac496b0505e0b04881581fe1396"
+      }
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "author": "NerveDeck",
+      "version": "1.4.0",
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/studio.zip",
+      "sha256": "227c322ce027a090c2ddc7b12079ee19cdb44529b6bcd1ae2875128c5a7a684a",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/studio.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/studio.phone.json",
+        "sha256": "718f971d43f944460fae3a2130f5ac88ec597c6ae324273a9acdd8f689efcb71"
+      }
+    },
+    {
+      "id": "void",
+      "name": "Void",
+      "author": "NerveDeck",
+      "version": "1.3.0",
+      "engine": 2,
+      "zipUrl": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/void.zip",
+      "sha256": "afad25236a654699c2c07490633f52d9ea1cc75d595278bdbc1f4a50c2d2feb0",
+      "preview": "https://raw.githubusercontent.com/NerveDeck/nervedeck-themes/master/previews/void.gif",
+      "phone": {
+        "url": "https://github.com/NerveDeck/nervedeck-themes/releases/download/v2026.12.04-1023/void.phone.json",
+        "sha256": "0e70a2d3f6312b91ae5d5d9ea1cdf164ffca29fbe9e53a1204c809bd77165215"
+      }
+    }
+  ]
 }
