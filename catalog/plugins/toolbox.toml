@@ -1,0 +1,5 @@
+id = "toolbox"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 100
+tags = ["Productivity", "Utilities"]

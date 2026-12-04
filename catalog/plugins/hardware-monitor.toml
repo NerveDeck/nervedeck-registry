@@ -1,0 +1,5 @@
+id = "hardware-monitor"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 91
+tags = ["System", "Monitoring"]

@@ -1,0 +1,5 @@
+id = "soundboard"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 92
+tags = ["Audio", "Streaming"]

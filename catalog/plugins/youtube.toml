@@ -1,0 +1,5 @@
+id = "youtube"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 23
+tags = ["Streaming", "Broadcast"]

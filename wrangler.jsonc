@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nervedeck-registry",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  // Plugin and theme registries are static files; /api/* reaches the Worker.
+  "assets": { "directory": "public", "run_worker_first": ["/api/*"], "not_found_handling": "none" },
+  // Moving to app.nervedeck.xyz: add it here and KEEP this one, because shipped apps and plugin
+  // builds call app.nervedeck.harshalkudale.com until they update.
+  "routes": [{ "pattern": "app.nervedeck.harshalkudale.com", "custom_domain": true }],
+  "workers_dev": false,
+  "observability": { "enabled": true },
+  "vars": {
+    // Public Google OAuth client id (Desktop app) used by the YouTube plugin; must be the same id
+    // the plugin is built with (GOOGLE_CLIENT_ID repo variable). Secret: `wrangler secret put GOOGLE_CLIENT_SECRET`.
+    "GOOGLE_CLIENT_ID": "894732749854-3bmm29lr28uouspd42fpc5649qqrsqqr.apps.googleusercontent.com"
+  }
+}

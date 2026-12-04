@@ -1,0 +1,5 @@
+id = "neovim"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 95
+tags = ["Developer tools", "Editor"]

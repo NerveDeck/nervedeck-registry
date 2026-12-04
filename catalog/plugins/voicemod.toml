@@ -1,0 +1,5 @@
+id = "voicemod"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 26
+tags = ["Voice", "Streaming"]

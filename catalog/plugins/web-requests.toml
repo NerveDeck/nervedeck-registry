@@ -1,0 +1,5 @@
+id = "web-requests"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 45
+tags = ["Automation", "Developer tools"]

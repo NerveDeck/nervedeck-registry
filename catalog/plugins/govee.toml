@@ -1,0 +1,5 @@
+id = "govee"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 29
+tags = ["Lighting", "Smart home"]

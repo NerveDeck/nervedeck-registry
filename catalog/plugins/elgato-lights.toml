@@ -1,0 +1,5 @@
+id = "elgato-lights"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 25
+tags = ["Lighting", "Streaming"]

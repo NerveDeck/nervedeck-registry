@@ -1,0 +1,6 @@
+id = "linux-tools"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+featured = true
+sort = 42
+tags = ["Linux", "Automation"]

@@ -1,0 +1,5 @@
+id = "usb-camera"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 113
+tags = ["Streaming", "Camera"]

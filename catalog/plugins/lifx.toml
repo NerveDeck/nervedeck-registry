@@ -1,0 +1,5 @@
+id = "lifx"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 97
+tags = ["Lighting", "Smart home"]

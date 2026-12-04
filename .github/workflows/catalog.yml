@@ -1,0 +1,54 @@
+# Builds the catalog (scripts/build.mjs) and commits public/; the push is the deploy (Cloudflare builds
+# this Worker on every push to master). Runs when a plugin or the themes release (repository_dispatch),
+# when the catalog sources change on master, nightly (to pick up a missed dispatch) and by hand.
+name: catalog
+on:
+  repository_dispatch:
+    types: [plugin-released, theme-released]
+  push:
+    branches: [master]
+    paths: ["catalog/**", "scripts/build.mjs", ".github/workflows/catalog.yml"]
+  pull_request:
+    paths: ["catalog/**", "scripts/build.mjs", ".github/workflows/catalog.yml"]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalog-${{ github.event_name == 'pull_request' && github.ref || 'master' }}
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Build (not committed)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/build.mjs
+  build:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: master }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/build.mjs
+      - name: Commit
+        run: |
+          git config user.name "nervedeck-catalog[bot]" && git config user.email "nervedeck-catalog@users.noreply.github.com"
+          git add -A public
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git commit -m "Catalog: ${{ github.event_name }}${{ github.event.action && format(' {0}', github.event.action) || '' }}"
+          git push

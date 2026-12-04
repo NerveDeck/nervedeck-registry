@@ -1,0 +1,5 @@
+id = "apple-music"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 94
+tags = ["Music", "Media"]

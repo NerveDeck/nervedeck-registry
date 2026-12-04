@@ -1,0 +1,5 @@
+id = "slides"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 65
+tags = ["Productivity", "Presentations"]

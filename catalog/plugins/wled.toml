@@ -1,0 +1,5 @@
+id = "wled"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 96
+tags = ["Lighting", "Smart home"]

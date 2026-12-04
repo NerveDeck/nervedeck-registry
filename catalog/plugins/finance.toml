@@ -1,0 +1,5 @@
+id = "finance"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 103
+tags = ["Finance", "Information"]

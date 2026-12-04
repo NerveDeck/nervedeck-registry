@@ -1,0 +1,5 @@
+id = "openrgb"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 109
+tags = ["Lighting", "RGB"]

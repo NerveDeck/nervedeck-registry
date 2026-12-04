@@ -1,0 +1,5 @@
+id = "weather"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 85
+tags = ["Weather", "Information"]

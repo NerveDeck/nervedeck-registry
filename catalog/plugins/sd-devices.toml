@@ -1,0 +1,4 @@
+id = "sd-devices"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+tags = ["Hardware"]

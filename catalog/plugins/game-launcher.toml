@@ -1,0 +1,5 @@
+id = "game-launcher"
+repo = "NerveDeck/nervedeck-plugins"
+first_party = true
+sort = 35
+tags = ["Gaming", "Launcher"]
