@@ -1,0 +1,258 @@
+{
+  "id": "usb-camera",
+  "name": "USB Camera",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:47Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/usb-camera/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/usb-camera-v2.0.0/com.nervedeck.usb-camera.ndplugin",
+        "sha256": "f2030d3aafbcdeb99e6f2cff44a0c5985a3e5ac632a21d39e9ebfcdce88724df",
+        "size": 3373077
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/usb-camera-v2.0.0/com.nervedeck.usb-camera.ndplugin",
+        "sha256": "f2030d3aafbcdeb99e6f2cff44a0c5985a3e5ac632a21d39e9ebfcdce88724df",
+        "size": 3373077
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "usb-camera-v2.0.0",
+      "released": "2026-12-04T09:32:47Z"
+    }
+  ],
+  "actions": {
+    "auto-exposure": {
+      "type": "key",
+      "label": "Auto Exposure",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "auto-hue": {
+      "type": "key",
+      "label": "Auto Hue",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "auto-white-balance": {
+      "type": "key",
+      "label": "Auto White Balance",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "autofocus": {
+      "type": "key",
+      "label": "Autofocus",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "backlight-dial": {
+      "type": "dial",
+      "label": "Backlight Compensation",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "contrast-dial": {
+      "type": "dial",
+      "label": "Contrast",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "control-dial": {
+      "type": "dial",
+      "label": "Camera Control",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "exposure-dial": {
+      "type": "dial",
+      "label": "Exposure",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "focus-dial": {
+      "type": "dial",
+      "label": "Focus",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "gain-dial": {
+      "type": "dial",
+      "label": "Gain",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "gamma-dial": {
+      "type": "dial",
+      "label": "Gamma",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "hue-dial": {
+      "type": "dial",
+      "label": "Hue",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "iris-dial": {
+      "type": "dial",
+      "label": "Iris",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "option": {
+      "type": "key",
+      "label": "Camera Option",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "pan-dial": {
+      "type": "dial",
+      "label": "Pan",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "reset": {
+      "type": "key",
+      "label": "Reset Camera Control",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "roll-dial": {
+      "type": "dial",
+      "label": "Roll",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "saturation-dial": {
+      "type": "dial",
+      "label": "Saturation",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "set": {
+      "type": "key",
+      "label": "Set Camera Control",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "sharpness-dial": {
+      "type": "dial",
+      "label": "Sharpness",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "switch": {
+      "type": "key",
+      "label": "Camera Switch",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "tilt-dial": {
+      "type": "dial",
+      "label": "Tilt",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "white-balance-dial": {
+      "type": "dial",
+      "label": "White Balance",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    },
+    "zoom-dial": {
+      "type": "dial",
+      "label": "Zoom",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

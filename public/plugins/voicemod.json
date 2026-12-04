@@ -1,0 +1,123 @@
+{
+  "id": "voicemod",
+  "name": "Voicemod",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:37Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemod/readme.md",
+    "platforms": {
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemod-v2.0.0/com.nervedeck.voicemod.ndplugin",
+        "sha256": "17a71b385902ce00e6ee347b05c97ae17863aa877580ddd934ea83d34576d748",
+        "size": 2633546
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemod-v2.0.0/com.nervedeck.voicemod.ndplugin",
+        "sha256": "17a71b385902ce00e6ee347b05c97ae17863aa877580ddd934ea83d34576d748",
+        "size": 2633546
+      }
+    }
+  },
+  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "voicemod-v2.0.0",
+      "released": "2026-12-04T09:30:37Z"
+    }
+  ],
+  "actions": {
+    "background-effects": {
+      "type": "key",
+      "label": "Background Effects",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "bleep": {
+      "type": "key",
+      "label": "Bleep",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "hear-myself": {
+      "type": "key",
+      "label": "Hear Myself",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "mute-mic": {
+      "type": "key",
+      "label": "Mute Microphone",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "mute-sounds-for-me": {
+      "type": "key",
+      "label": "Mute Sounds for Me",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "play-sound": {
+      "type": "key",
+      "label": "Play Sound",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "random-voice": {
+      "type": "key",
+      "label": "Random Voice",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "stop-sounds": {
+      "type": "key",
+      "label": "Stop All Sounds",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "voice": {
+      "type": "key",
+      "label": "Select Voice",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "voice-changer": {
+      "type": "key",
+      "label": "Voice Changer",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

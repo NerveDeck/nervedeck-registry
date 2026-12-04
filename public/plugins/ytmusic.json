@@ -1,0 +1,158 @@
+{
+  "id": "ytmusic",
+  "name": "YouTube Music Desktop",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:22Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/ytmusic/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
+        "sha256": "7f25e89983e160f7349e60b0f096e2ccb47379dfbfb1dfe2b2c3971f85a496de",
+        "size": 8994387
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
+        "sha256": "7f25e89983e160f7349e60b0f096e2ccb47379dfbfb1dfe2b2c3971f85a496de",
+        "size": 8994387
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
+        "sha256": "7f25e89983e160f7349e60b0f096e2ccb47379dfbfb1dfe2b2c3971f85a496de",
+        "size": 8994387
+      }
+    }
+  },
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "ytmusic-v2.0.0",
+      "released": "2026-12-04T09:30:22Z"
+    }
+  ],
+  "actions": {
+    "dislike": {
+      "type": "key",
+      "label": "Dislike",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "like": {
+      "type": "key",
+      "label": "Like",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "mute": {
+      "type": "key",
+      "label": "Mute",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "next": {
+      "type": "key",
+      "label": "Next",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "now-playing": {
+      "type": "key",
+      "label": "Now Playing",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "play-pause": {
+      "type": "key",
+      "label": "Play / Pause",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "play-playlist": {
+      "type": "key",
+      "label": "Play Playlist",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "previous": {
+      "type": "key",
+      "label": "Previous",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "repeat": {
+      "type": "key",
+      "label": "Repeat",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "seek": {
+      "type": "key",
+      "label": "Seek",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "shuffle": {
+      "type": "key",
+      "label": "Shuffle",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "volume-dial": {
+      "type": "dial",
+      "label": "Volume",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

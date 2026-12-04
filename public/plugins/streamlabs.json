@@ -1,0 +1,105 @@
+{
+  "id": "streamlabs",
+  "name": "Streamlabs Desktop",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:33Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/streamlabs/readme.md",
+    "platforms": {
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamlabs-v2.0.0/com.nervedeck.streamlabs.ndplugin",
+        "sha256": "12e9662f28740065e6ebacb97db4147c3df0c9ed265b9fff109de8018cf7094d",
+        "size": 2663127
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamlabs-v2.0.0/com.nervedeck.streamlabs.ndplugin",
+        "sha256": "12e9662f28740065e6ebacb97db4147c3df0c9ed265b9fff109de8018cf7094d",
+        "size": 2663127
+      }
+    }
+  },
+  "changelog": "- Dial counterpart for each slider (for hardware dials: turn left / right changes the value by the step).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "streamlabs-v2.0.0",
+      "released": "2026-12-04T09:30:33Z"
+    }
+  ],
+  "actions": {
+    "audio-mute": {
+      "type": "key",
+      "label": "Mute Audio Source",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "audio-volume-dial": {
+      "type": "dial",
+      "label": "Audio Source Volume",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "record": {
+      "type": "key",
+      "label": "Record",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "replay-buffer": {
+      "type": "key",
+      "label": "Replay Buffer",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "save-replay": {
+      "type": "key",
+      "label": "Save Replay",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "scene": {
+      "type": "key",
+      "label": "Scene",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "source-visibility": {
+      "type": "key",
+      "label": "Source Visibility",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    },
+    "stream": {
+      "type": "key",
+      "label": "Go Live",
+      "icon": null,
+      "platforms": [
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

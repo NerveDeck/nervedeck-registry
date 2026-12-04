@@ -1,0 +1,298 @@
+{
+  "id": "obs",
+  "name": "OBS Studio",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:27Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/obs/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
+        "sha256": "7ae4eb86da88a249e9122a0601fc2cfea42b1d5ae2f5b22ea2022f4cd3eba43e",
+        "size": 6954248
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
+        "sha256": "7ae4eb86da88a249e9122a0601fc2cfea42b1d5ae2f5b22ea2022f4cd3eba43e",
+        "size": 6954248
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
+        "sha256": "7ae4eb86da88a249e9122a0601fc2cfea42b1d5ae2f5b22ea2022f4cd3eba43e",
+        "size": 6954248
+      }
+    }
+  },
+  "changelog": "- A Stream Deck contract plugin (keys and dials) built on nervedeck-sdk: runs in NerveDeck and Stream Deck.\n- The connection is set up in the action settings; no separate setup program.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "obs-v2.0.0",
+      "released": "2026-12-04T09:32:27Z"
+    }
+  ],
+  "actions": {
+    "record": {
+      "type": "key",
+      "label": "Record",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "record-pause": {
+      "type": "key",
+      "label": "Record Pause",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "chapter-marker": {
+      "type": "key",
+      "label": "Chapter Marker",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stream": {
+      "type": "key",
+      "label": "Stream",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "virtual-cam": {
+      "type": "key",
+      "label": "Virtual Camera",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "replay-buffer": {
+      "type": "key",
+      "label": "Replay Buffer",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "replay-buffer-save": {
+      "type": "key",
+      "label": "Save Replay",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "scene-collection": {
+      "type": "key",
+      "label": "Scene Collection",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "profile": {
+      "type": "key",
+      "label": "Profile",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "scene": {
+      "type": "key",
+      "label": "Scene",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "source-visibility": {
+      "type": "key",
+      "label": "Source Visibility",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "audio-mixer": {
+      "type": "key",
+      "label": "Audio Mixer",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "media-source-control": {
+      "type": "key",
+      "label": "Media Source Control",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "studio-mode": {
+      "type": "key",
+      "label": "Studio Mode",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "transition": {
+      "type": "key",
+      "label": "Transition",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "filter": {
+      "type": "key",
+      "label": "Filter",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "screenshot": {
+      "type": "key",
+      "label": "Screenshot",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "scene-transition": {
+      "type": "key",
+      "label": "Scene Transition",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "previous-scene": {
+      "type": "key",
+      "label": "Previous Scene",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "preview-scene": {
+      "type": "key",
+      "label": "Preview Scene",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "source-volume-dial": {
+      "type": "dial",
+      "label": "Source Volume",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stats": {
+      "type": "key",
+      "label": "OBS Stats",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "browser-source": {
+      "type": "key",
+      "label": "Browser Source",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "split-recording": {
+      "type": "key",
+      "label": "Split Recording",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "set-text": {
+      "type": "key",
+      "label": "Set Text",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "output-time": {
+      "type": "key",
+      "label": "Stream / Record Time",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

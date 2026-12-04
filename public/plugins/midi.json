@@ -1,0 +1,108 @@
+{
+  "id": "midi",
+  "name": "MIDI",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:59Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/midi/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
+        "sha256": "cbfe666839be50e18b1c5af959ed9517f7e2963787dba3e6b193a7cc795872dd",
+        "size": 5034681
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
+        "sha256": "cbfe666839be50e18b1c5af959ed9517f7e2963787dba3e6b193a7cc795872dd",
+        "size": 5034681
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
+        "sha256": "cbfe666839be50e18b1c5af959ed9517f7e2963787dba3e6b193a7cc795872dd",
+        "size": 5034681
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Its virtual MIDI ports are named after NerveDeck.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "midi-v2.0.0",
+      "released": "2026-12-04T09:30:59Z"
+    }
+  ],
+  "actions": {
+    "cc": {
+      "type": "key",
+      "label": "Control Change",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "cc-toggle": {
+      "type": "key",
+      "label": "CC Toggle",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "cc-value-dial": {
+      "type": "dial",
+      "label": "CC Value",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "note": {
+      "type": "key",
+      "label": "Note",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "program": {
+      "type": "key",
+      "label": "Program Change",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "raw": {
+      "type": "key",
+      "label": "Send MIDI Message",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "received": {
+      "type": "key",
+      "label": "Received Value",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

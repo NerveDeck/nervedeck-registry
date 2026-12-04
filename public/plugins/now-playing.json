@@ -1,0 +1,88 @@
+{
+  "id": "now-playing",
+  "name": "Now Playing",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:18Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/now-playing/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
+        "sha256": "5fe8efb6345820c81f34601415156e3513a4ef6fdc5d553f8b04f496f98f2f11",
+        "size": 11465273
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
+        "sha256": "5fe8efb6345820c81f34601415156e3513a4ef6fdc5d553f8b04f496f98f2f11",
+        "size": 11465273
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
+        "sha256": "5fe8efb6345820c81f34601415156e3513a4ef6fdc5d553f8b04f496f98f2f11",
+        "size": 11465273
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "now-playing-v2.0.0",
+      "released": "2026-12-04T09:32:18Z"
+    }
+  ],
+  "actions": {
+    "next": {
+      "type": "key",
+      "label": "Next Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "now-playing": {
+      "type": "key",
+      "label": "Now Playing",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "play-pause": {
+      "type": "key",
+      "label": "Play / Pause",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "position-dial": {
+      "type": "dial",
+      "label": "Position",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "previous": {
+      "type": "key",
+      "label": "Previous Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

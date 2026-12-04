@@ -1,0 +1,108 @@
+{
+  "id": "soundboard",
+  "name": "Soundboard",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:07Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/soundboard/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
+        "sha256": "9c37846e141d437ae904c351bc28fe2fe53d955f2bed9443755327cc74bcf454",
+        "size": 7532380
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
+        "sha256": "9c37846e141d437ae904c351bc28fe2fe53d955f2bed9443755327cc74bcf454",
+        "size": 7532380
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
+        "sha256": "9c37846e141d437ae904c351bc28fe2fe53d955f2bed9443755327cc74bcf454",
+        "size": 7532380
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "soundboard-v2.0.0",
+      "released": "2026-12-04T09:31:07Z"
+    }
+  ],
+  "actions": {
+    "hold": {
+      "type": "key",
+      "label": "Hold to Play",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "master-volume-dial": {
+      "type": "dial",
+      "label": "Soundboard Volume",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "play": {
+      "type": "key",
+      "label": "Play Sound",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "soundpad-pause": {
+      "type": "key",
+      "label": "Soundpad: Pause / Resume",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "soundpad-play": {
+      "type": "key",
+      "label": "Soundpad: Play Sound",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "soundpad-stop": {
+      "type": "key",
+      "label": "Soundpad: Stop",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stop-all": {
+      "type": "key",
+      "label": "Stop All Sounds",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

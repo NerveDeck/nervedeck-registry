@@ -1,0 +1,168 @@
+{
+  "id": "files",
+  "name": "Files",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:33Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/files/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
+        "sha256": "a2eada4fa65931caf8347de2ce554a9d8d6c8e17f50e177c4132889bebd109e6",
+        "size": 11115300
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
+        "sha256": "a2eada4fa65931caf8347de2ce554a9d8d6c8e17f50e177c4132889bebd109e6",
+        "size": 11115300
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
+        "sha256": "a2eada4fa65931caf8347de2ce554a9d8d6c8e17f50e177c4132889bebd109e6",
+        "size": 11115300
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "files-v2.0.0",
+      "released": "2026-12-04T09:31:33Z"
+    }
+  ],
+  "actions": {
+    "convert-image": {
+      "type": "key",
+      "label": "Convert Images",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "copy-path": {
+      "type": "key",
+      "label": "Copy Path",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "images-to-pdf": {
+      "type": "key",
+      "label": "Images to PDF",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "merge-pdfs": {
+      "type": "key",
+      "label": "Merge PDFs",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "move-copy": {
+      "type": "key",
+      "label": "Move or Copy to Folder",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "new-item": {
+      "type": "key",
+      "label": "New File in Folder",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "rename": {
+      "type": "key",
+      "label": "Rename",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "resize-image": {
+      "type": "key",
+      "label": "Resize Images",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "rotate-image": {
+      "type": "key",
+      "label": "Rotate Images",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "split-pdf": {
+      "type": "key",
+      "label": "Split PDF into Pages",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "strip-metadata": {
+      "type": "key",
+      "label": "Remove Image Metadata",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "unzip": {
+      "type": "key",
+      "label": "Unzip",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "zip": {
+      "type": "key",
+      "label": "Zip",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

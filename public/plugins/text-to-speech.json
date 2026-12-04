@@ -1,0 +1,88 @@
+{
+  "id": "text-to-speech",
+  "name": "Text to Speech",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:40Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/text-to-speech/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
+        "sha256": "a7581b9da7794d40127eca241e9e08627382d9b273a80f2f852be14f5519db98",
+        "size": 6599278
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
+        "sha256": "a7581b9da7794d40127eca241e9e08627382d9b273a80f2f852be14f5519db98",
+        "size": 6599278
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
+        "sha256": "a7581b9da7794d40127eca241e9e08627382d9b273a80f2f852be14f5519db98",
+        "size": 6599278
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "text-to-speech-v2.0.0",
+      "released": "2026-12-04T09:32:40Z"
+    }
+  ],
+  "actions": {
+    "rate-dial": {
+      "type": "dial",
+      "label": "Speech Rate",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "speak": {
+      "type": "key",
+      "label": "Speak Text",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stop": {
+      "type": "key",
+      "label": "Stop Speaking",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "voice": {
+      "type": "key",
+      "label": "Use Voice",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "volume-dial": {
+      "type": "dial",
+      "label": "Speech Volume",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

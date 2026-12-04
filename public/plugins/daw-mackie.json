@@ -1,0 +1,208 @@
+{
+  "id": "daw-mackie",
+  "name": "DAW Control (Mackie)",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:55Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/daw-mackie/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
+        "sha256": "dd2c8ef7eee300ebdb62d71e5bdf83151e5309a56d5933a84baaf1b9202e331e",
+        "size": 4975881
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
+        "sha256": "dd2c8ef7eee300ebdb62d71e5bdf83151e5309a56d5933a84baaf1b9202e331e",
+        "size": 4975881
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
+        "sha256": "dd2c8ef7eee300ebdb62d71e5bdf83151e5309a56d5933a84baaf1b9202e331e",
+        "size": 4975881
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Its virtual MIDI ports are named after NerveDeck.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "daw-mackie-v2.0.0",
+      "released": "2026-12-04T09:30:55Z"
+    }
+  ],
+  "actions": {
+    "bank": {
+      "type": "key",
+      "label": "Bank / Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "bank-scroll-dial": {
+      "type": "dial",
+      "label": "Bank / Track Scroll",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "button": {
+      "type": "key",
+      "label": "Mackie Button",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "cycle": {
+      "type": "key",
+      "label": "Loop",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "fader-dial": {
+      "type": "dial",
+      "label": "Fader",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "fast-forward": {
+      "type": "key",
+      "label": "Fast Forward",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "jog-dial": {
+      "type": "dial",
+      "label": "Jog Wheel",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "mute": {
+      "type": "key",
+      "label": "Mute Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "play": {
+      "type": "key",
+      "label": "Play",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "rec-arm": {
+      "type": "key",
+      "label": "Record Arm Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "record": {
+      "type": "key",
+      "label": "Record",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "rewind": {
+      "type": "key",
+      "label": "Rewind",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "select": {
+      "type": "key",
+      "label": "Select Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "solo": {
+      "type": "key",
+      "label": "Solo Track",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stop": {
+      "type": "key",
+      "label": "Stop",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "time": {
+      "type": "key",
+      "label": "Time Display",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "vpot-dial": {
+      "type": "dial",
+      "label": "V-Pot",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

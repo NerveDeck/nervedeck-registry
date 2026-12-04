@@ -1,3 +1,1428 @@
 {
-  "plugins": []
+  "plugins": [
+    {
+      "id": "obs",
+      "uuid": "com.nervedeck.obs",
+      "name": "OBS Studio",
+      "summary": "Control OBS Studio — record, stream, scenes, sources & more.",
+      "description": "Control OBS Studio — record, stream, scenes, sources & more.",
+      "author": "NerveDeck",
+      "tags": [
+        "Streaming",
+        "Broadcast"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/obs-v2.0.0/obs/icons/plugin.png",
+      "firstParty": true,
+      "featured": true,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:27Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/obs/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
+            "sha256": "7ae4eb86da88a249e9122a0601fc2cfea42b1d5ae2f5b22ea2022f4cd3eba43e",
+            "size": 6954248
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
+            "sha256": "7ae4eb86da88a249e9122a0601fc2cfea42b1d5ae2f5b22ea2022f4cd3eba43e",
+            "size": 6954248
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
+            "sha256": "7ae4eb86da88a249e9122a0601fc2cfea42b1d5ae2f5b22ea2022f4cd3eba43e",
+            "size": 6954248
+          }
+        }
+      },
+      "detail": "/plugins/obs.json"
+    },
+    {
+      "id": "linux-tools",
+      "uuid": "com.nervedeck.linux-tools",
+      "name": "Linux Tools",
+      "summary": "Window management, workspaces, per-app volume, audio devices and system actions for GNOME and KDE Plasma.",
+      "description": "Window management, workspaces, per-app volume, audio devices and system actions for GNOME and KDE Plasma.",
+      "author": "NerveDeck",
+      "tags": [
+        "Linux",
+        "Automation"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/linux-tools-v2.0.0/linux-tools/icons/plugin.png",
+      "firstParty": true,
+      "featured": true,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:04Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/linux-tools/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.0/com.nervedeck.linux-tools.ndplugin",
+            "sha256": "15f1369632f249d6b4cc9558637fd0f9c936e8e6b2b1344facd0fe8387d89914",
+            "size": 4177718
+          }
+        }
+      },
+      "detail": "/plugins/linux-tools.json"
+    },
+    {
+      "id": "ytmusic",
+      "uuid": "com.nervedeck.ytmusic",
+      "name": "YouTube Music Desktop",
+      "summary": "Control the YouTube Music Desktop App: playback, likes, volume, queue and playlists.",
+      "description": "Control the YouTube Music Desktop App: playback, likes, volume, queue and playlists.",
+      "author": "NerveDeck",
+      "tags": [
+        "Music",
+        "Media"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/ytmusic-v2.0.0/ytmusic/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:22Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/ytmusic/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
+            "sha256": "7f25e89983e160f7349e60b0f096e2ccb47379dfbfb1dfe2b2c3971f85a496de",
+            "size": 8994387
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
+            "sha256": "7f25e89983e160f7349e60b0f096e2ccb47379dfbfb1dfe2b2c3971f85a496de",
+            "size": 8994387
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
+            "sha256": "7f25e89983e160f7349e60b0f096e2ccb47379dfbfb1dfe2b2c3971f85a496de",
+            "size": 8994387
+          }
+        }
+      },
+      "detail": "/plugins/ytmusic.json"
+    },
+    {
+      "id": "now-playing",
+      "uuid": "com.nervedeck.now-playing",
+      "name": "Now Playing",
+      "summary": "What any media player is playing, with its cover, and play/pause, next, previous and seeking: browsers, Spotify, VLC and every app with media controls.",
+      "description": "What any media player is playing, with its cover, and play/pause, next, previous and seeking: browsers, Spotify, VLC and every app with media controls.",
+      "author": "NerveDeck",
+      "tags": [
+        "Music",
+        "Media"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/now-playing-v2.0.0/now-playing/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:18Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/now-playing/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
+            "sha256": "5fe8efb6345820c81f34601415156e3513a4ef6fdc5d553f8b04f496f98f2f11",
+            "size": 11465273
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
+            "sha256": "5fe8efb6345820c81f34601415156e3513a4ef6fdc5d553f8b04f496f98f2f11",
+            "size": 11465273
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
+            "sha256": "5fe8efb6345820c81f34601415156e3513a4ef6fdc5d553f8b04f496f98f2f11",
+            "size": 11465273
+          }
+        }
+      },
+      "detail": "/plugins/now-playing.json"
+    },
+    {
+      "id": "streamlabs",
+      "uuid": "com.nervedeck.streamlabs",
+      "name": "Streamlabs Desktop",
+      "summary": "Go live, record, replay buffer, scenes, sources and audio in Streamlabs Desktop.",
+      "description": "Go live, record, replay buffer, scenes, sources and audio in Streamlabs Desktop.",
+      "author": "NerveDeck",
+      "tags": [
+        "Streaming",
+        "Broadcast"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/streamlabs-v2.0.0/streamlabs/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:33Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/streamlabs/readme.md",
+        "platforms": {
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamlabs-v2.0.0/com.nervedeck.streamlabs.ndplugin",
+            "sha256": "12e9662f28740065e6ebacb97db4147c3df0c9ed265b9fff109de8018cf7094d",
+            "size": 2663127
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamlabs-v2.0.0/com.nervedeck.streamlabs.ndplugin",
+            "sha256": "12e9662f28740065e6ebacb97db4147c3df0c9ed265b9fff109de8018cf7094d",
+            "size": 2663127
+          }
+        }
+      },
+      "detail": "/plugins/streamlabs.json"
+    },
+    {
+      "id": "streamerbot",
+      "uuid": "com.nervedeck.streamerbot",
+      "name": "Streamer.bot",
+      "summary": "Run Streamer.bot actions and code triggers, a wheel of an action group, and show global variables. Streamer.bot reaches Twitch, YouTube, Kick, OBS and more.",
+      "description": "Run Streamer.bot actions and code triggers, a wheel of an action group, and show global variables. Streamer.bot reaches Twitch, YouTube, Kick, OBS and more.",
+      "author": "NerveDeck",
+      "tags": [
+        "Streaming",
+        "Automation"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/streamerbot-v2.0.0/streamerbot/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:30Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/streamerbot/readme.md",
+        "platforms": {
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamerbot-v2.0.0/com.nervedeck.streamerbot.ndplugin",
+            "sha256": "62c3beb407efc9117d56b69a9acffe0b6bd064e628cc83fb14f53c9f70be0c1f",
+            "size": 1045007
+          }
+        }
+      },
+      "detail": "/plugins/streamerbot.json"
+    },
+    {
+      "id": "youtube",
+      "uuid": "com.nervedeck.youtube",
+      "name": "YouTube",
+      "summary": "YouTube live viewers, channel stats and the Studio live dashboard (read-only sign-in).",
+      "description": "YouTube live viewers, channel stats and the Studio live dashboard (read-only sign-in).",
+      "author": "NerveDeck",
+      "tags": [
+        "Streaming",
+        "Broadcast"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/youtube-v2.0.0/youtube/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:27Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/youtube/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v2.0.0/com.nervedeck.youtube.ndplugin",
+            "sha256": "9cd44cc68cb54282e024b690f61bb2bb62fef88d63f6e83573c033791993a7ab",
+            "size": 8785220
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v2.0.0/com.nervedeck.youtube.ndplugin",
+            "sha256": "9cd44cc68cb54282e024b690f61bb2bb62fef88d63f6e83573c033791993a7ab",
+            "size": 8785220
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v2.0.0/com.nervedeck.youtube.ndplugin",
+            "sha256": "9cd44cc68cb54282e024b690f61bb2bb62fef88d63f6e83573c033791993a7ab",
+            "size": 8785220
+          }
+        }
+      },
+      "detail": "/plugins/youtube.json"
+    },
+    {
+      "id": "voicemeeter",
+      "uuid": "com.nervedeck.voicemeeter",
+      "name": "Voicemeeter",
+      "summary": "Voicemeeter, Banana and Potato: strip and bus mute and gain on a dial, A1–A5 / B1–B3 routing, Macro Buttons and configurations.",
+      "description": "Voicemeeter, Banana and Potato: strip and bus mute and gain on a dial, A1–A5 / B1–B3 routing, Macro Buttons and configurations.",
+      "author": "NerveDeck",
+      "tags": [
+        "Audio",
+        "Streaming"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/voicemeeter-v2.0.0/voicemeeter/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:02Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemeeter/readme.md",
+        "platforms": {
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemeeter-v2.0.0/com.nervedeck.voicemeeter.ndplugin",
+            "sha256": "85548ec1857e9df2c53fe5ece1b10946c24c1b6eba1d6be05e1d79df42aecbdf",
+            "size": 890527
+          }
+        }
+      },
+      "detail": "/plugins/voicemeeter.json"
+    },
+    {
+      "id": "elgato-lights",
+      "uuid": "com.nervedeck.elgato-lights",
+      "name": "Elgato Lights",
+      "summary": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
+      "description": "Key Light, Ring Light and Light Strip: power, brightness, temperature and color.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "Streaming"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/elgato-lights-v2.0.0/elgato-lights/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:27Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/elgato-lights/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/elgato-lights-v2.0.0/com.nervedeck.elgato-lights.ndplugin",
+            "sha256": "069952498021e7287bc88905375ec47e8d6209f1f3d95c3d3ee0cbcab8492073",
+            "size": 8682842
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/elgato-lights-v2.0.0/com.nervedeck.elgato-lights.ndplugin",
+            "sha256": "069952498021e7287bc88905375ec47e8d6209f1f3d95c3d3ee0cbcab8492073",
+            "size": 8682842
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/elgato-lights-v2.0.0/com.nervedeck.elgato-lights.ndplugin",
+            "sha256": "069952498021e7287bc88905375ec47e8d6209f1f3d95c3d3ee0cbcab8492073",
+            "size": 8682842
+          }
+        }
+      },
+      "detail": "/plugins/elgato-lights.json"
+    },
+    {
+      "id": "voicemod",
+      "uuid": "com.nervedeck.voicemod",
+      "name": "Voicemod",
+      "summary": "Voicemod voices, voice changer, hear myself, background effects, mic mute and soundboard.",
+      "description": "Voicemod voices, voice changer, hear myself, background effects, mic mute and soundboard.",
+      "author": "NerveDeck",
+      "tags": [
+        "Voice",
+        "Streaming"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/voicemod-v2.0.0/voicemod/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:37Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemod/readme.md",
+        "platforms": {
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemod-v2.0.0/com.nervedeck.voicemod.ndplugin",
+            "sha256": "17a71b385902ce00e6ee347b05c97ae17863aa877580ddd934ea83d34576d748",
+            "size": 2633546
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemod-v2.0.0/com.nervedeck.voicemod.ndplugin",
+            "sha256": "17a71b385902ce00e6ee347b05c97ae17863aa877580ddd934ea83d34576d748",
+            "size": 2633546
+          }
+        }
+      },
+      "detail": "/plugins/voicemod.json"
+    },
+    {
+      "id": "hue",
+      "uuid": "com.nervedeck.hue",
+      "name": "Philips Hue",
+      "summary": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
+      "description": "Hue lights, rooms and zones: power, brightness, color temperature, color and scenes.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "Smart home"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/hue-v2.0.0/hue/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:56Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/hue/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hue-v2.0.0/com.nervedeck.hue.ndplugin",
+            "sha256": "c44071b871f4065e01eec502fed383d65bf265850ec98a1eab8acd33d637cbee",
+            "size": 8825854
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hue-v2.0.0/com.nervedeck.hue.ndplugin",
+            "sha256": "c44071b871f4065e01eec502fed383d65bf265850ec98a1eab8acd33d637cbee",
+            "size": 8825854
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hue-v2.0.0/com.nervedeck.hue.ndplugin",
+            "sha256": "c44071b871f4065e01eec502fed383d65bf265850ec98a1eab8acd33d637cbee",
+            "size": 8825854
+          }
+        }
+      },
+      "detail": "/plugins/hue.json"
+    },
+    {
+      "id": "govee",
+      "uuid": "com.nervedeck.govee",
+      "name": "Govee",
+      "summary": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
+      "description": "Govee lights and light strips: power, brightness, color, color temperature and scenes. Local LAN control, or your Govee API key for other models.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "Smart home"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/govee-v2.0.0/govee/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:47Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/govee/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
+            "sha256": "db41febc9869e9e441f66ca94770fe679b478071ec94c93be5bc907d0a15332e",
+            "size": 8860603
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
+            "sha256": "db41febc9869e9e441f66ca94770fe679b478071ec94c93be5bc907d0a15332e",
+            "size": 8860603
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
+            "sha256": "db41febc9869e9e441f66ca94770fe679b478071ec94c93be5bc907d0a15332e",
+            "size": 8860603
+          }
+        }
+      },
+      "detail": "/plugins/govee.json"
+    },
+    {
+      "id": "nanoleaf",
+      "uuid": "com.nervedeck.nanoleaf",
+      "name": "Nanoleaf",
+      "summary": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
+      "description": "Nanoleaf Shapes, Elements, Canvas, Lines and lightstrips: power, brightness, color temperature, color and effects.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "Smart home"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/nanoleaf-v2.0.0/nanoleaf/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:08Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/nanoleaf/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/nanoleaf-v2.0.0/com.nervedeck.nanoleaf.ndplugin",
+            "sha256": "405ca5946bc2041fd42b6e434272690927c5a0ff93c98c73218c1a336e7511c4",
+            "size": 8730132
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/nanoleaf-v2.0.0/com.nervedeck.nanoleaf.ndplugin",
+            "sha256": "405ca5946bc2041fd42b6e434272690927c5a0ff93c98c73218c1a336e7511c4",
+            "size": 8730132
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/nanoleaf-v2.0.0/com.nervedeck.nanoleaf.ndplugin",
+            "sha256": "405ca5946bc2041fd42b6e434272690927c5a0ff93c98c73218c1a336e7511c4",
+            "size": 8730132
+          }
+        }
+      },
+      "detail": "/plugins/nanoleaf.json"
+    },
+    {
+      "id": "coding-agents",
+      "uuid": "com.nervedeck.coding-agents",
+      "name": "Coding Agents",
+      "summary": "See what your Claude Code and Codex sessions are doing (working, waiting for approval, your turn) and approve or deny Claude Code's requests from a key.",
+      "description": "See what your Claude Code and Codex sessions are doing (working, waiting for approval, your turn) and approve or deny Claude Code's requests from a key.",
+      "author": "NerveDeck",
+      "tags": [
+        "Developer tools",
+        "AI"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/coding-agents-v2.0.0/coding-agents/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:50Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/coding-agents/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
+            "sha256": "94a8dfbe9bcb0ab119c467487c655d06499f7aea12bc68d6b77aa1d01bab47a8",
+            "size": 9791798
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
+            "sha256": "94a8dfbe9bcb0ab119c467487c655d06499f7aea12bc68d6b77aa1d01bab47a8",
+            "size": 9791798
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
+            "sha256": "94a8dfbe9bcb0ab119c467487c655d06499f7aea12bc68d6b77aa1d01bab47a8",
+            "size": 9791798
+          }
+        }
+      },
+      "detail": "/plugins/coding-agents.json"
+    },
+    {
+      "id": "game-launcher",
+      "uuid": "com.nervedeck.game-launcher",
+      "name": "Game Launcher",
+      "summary": "Launch your installed Steam, Heroic and Lutris games from a key or a wheel, and close a running game.",
+      "description": "Launch your installed Steam, Heroic and Lutris games from a key or a wheel, and close a running game.",
+      "author": "NerveDeck",
+      "tags": [
+        "Gaming",
+        "Launcher"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/game-launcher-v2.0.0/game-launcher/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:42Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/game-launcher/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
+            "sha256": "ef7c302abef7a5d440da428fbf51fd78c797a56652b351400e717597f28f24b3",
+            "size": 6074019
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
+            "sha256": "ef7c302abef7a5d440da428fbf51fd78c797a56652b351400e717597f28f24b3",
+            "size": 6074019
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
+            "sha256": "ef7c302abef7a5d440da428fbf51fd78c797a56652b351400e717597f28f24b3",
+            "size": 6074019
+          }
+        }
+      },
+      "detail": "/plugins/game-launcher.json"
+    },
+    {
+      "id": "files",
+      "uuid": "com.nervedeck.files",
+      "name": "Files",
+      "summary": "Act on the files selected in Dolphin: convert and resize images, merge PDFs, zip, rename, copy paths.",
+      "description": "Act on the files selected in Dolphin: convert and resize images, merge PDFs, zip, rename, copy paths.",
+      "author": "NerveDeck",
+      "tags": [
+        "Files",
+        "Productivity"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/files-v2.0.0/files/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:33Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/files/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
+            "sha256": "a2eada4fa65931caf8347de2ce554a9d8d6c8e17f50e177c4132889bebd109e6",
+            "size": 11115300
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
+            "sha256": "a2eada4fa65931caf8347de2ce554a9d8d6c8e17f50e177c4132889bebd109e6",
+            "size": 11115300
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
+            "sha256": "a2eada4fa65931caf8347de2ce554a9d8d6c8e17f50e177c4132889bebd109e6",
+            "size": 11115300
+          }
+        }
+      },
+      "detail": "/plugins/files.json"
+    },
+    {
+      "id": "web-requests",
+      "uuid": "com.nervedeck.web-requests",
+      "name": "Web Requests",
+      "summary": "Call any web address from a key: webhooks (IFTTT, n8n, Zapier, Make), REST APIs, local servers. Show a value from a JSON reply on a key, and switch things on and off.",
+      "description": "Call any web address from a key: webhooks (IFTTT, n8n, Zapier, Make), REST APIs, local servers. Show a value from a JSON reply on a key, and switch things on and off.",
+      "author": "NerveDeck",
+      "tags": [
+        "Automation",
+        "Developer tools"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/web-requests-v2.0.0/web-requests/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:17Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/web-requests/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
+            "sha256": "6e64817c182099d629fdadbb95ef9a1db7625bdb8ae8cc1acb2548c6e8ed1da5",
+            "size": 10284319
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
+            "sha256": "6e64817c182099d629fdadbb95ef9a1db7625bdb8ae8cc1acb2548c6e8ed1da5",
+            "size": 10284319
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
+            "sha256": "6e64817c182099d629fdadbb95ef9a1db7625bdb8ae8cc1acb2548c6e8ed1da5",
+            "size": 10284319
+          }
+        }
+      },
+      "detail": "/plugins/web-requests.json"
+    },
+    {
+      "id": "docker",
+      "uuid": "com.nervedeck.docker",
+      "name": "Docker",
+      "summary": "Start, stop and restart containers and Compose projects, and see what is running. Works with Docker Desktop, Docker Engine, Colima, OrbStack and Podman.",
+      "description": "Start, stop and restart containers and Compose projects, and see what is running. Works with Docker Desktop, Docker Engine, Colima, OrbStack and Podman.",
+      "author": "NerveDeck",
+      "tags": [
+        "Developer tools",
+        "Automation"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/docker-v2.0.0/docker/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:23Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/docker/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
+            "sha256": "8a038e2938f43e937674a0a57986f3f2f49de09b1a05ea484cd6357673f09577",
+            "size": 4942706
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
+            "sha256": "8a038e2938f43e937674a0a57986f3f2f49de09b1a05ea484cd6357673f09577",
+            "size": 4942706
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
+            "sha256": "8a038e2938f43e937674a0a57986f3f2f49de09b1a05ea484cd6357673f09577",
+            "size": 4942706
+          }
+        }
+      },
+      "detail": "/plugins/docker.json"
+    },
+    {
+      "id": "slides",
+      "uuid": "com.nervedeck.slides",
+      "name": "Slides",
+      "summary": "Present from NerveDeck: next and previous slide, start, end, go to slide, black screen and a slide counter in LibreOffice Impress.",
+      "description": "Present from NerveDeck: next and previous slide, start, end, go to slide, black screen and a slide counter in LibreOffice Impress.",
+      "author": "NerveDeck",
+      "tags": [
+        "Productivity",
+        "Presentations"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/slides-v2.0.0/slides/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:11Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/slides/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
+            "sha256": "758b247d4386323c8b9c969ce7d1ba053e5b5f088043fc80920f6e20f8610198",
+            "size": 4906924
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
+            "sha256": "758b247d4386323c8b9c969ce7d1ba053e5b5f088043fc80920f6e20f8610198",
+            "size": 4906924
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
+            "sha256": "758b247d4386323c8b9c969ce7d1ba053e5b5f088043fc80920f6e20f8610198",
+            "size": 4906924
+          }
+        }
+      },
+      "detail": "/plugins/slides.json"
+    },
+    {
+      "id": "vlc",
+      "uuid": "com.nervedeck.vlc",
+      "name": "VLC",
+      "summary": "Control VLC over its built-in HTTP interface.",
+      "description": "Control VLC over its built-in HTTP interface.",
+      "author": "NerveDeck",
+      "tags": [
+        "Media",
+        "Playback"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/vlc-v2.0.0/vlc/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:41Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/vlc/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
+            "sha256": "ffdd8f1f8a96c42411bb8d4b4676a165d1c891665930847010009ba322710d13",
+            "size": 8569492
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
+            "sha256": "ffdd8f1f8a96c42411bb8d4b4676a165d1c891665930847010009ba322710d13",
+            "size": 8569492
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
+            "sha256": "ffdd8f1f8a96c42411bb8d4b4676a165d1c891665930847010009ba322710d13",
+            "size": 8569492
+          }
+        }
+      },
+      "detail": "/plugins/vlc.json"
+    },
+    {
+      "id": "weather",
+      "uuid": "com.nervedeck.weather",
+      "name": "Weather",
+      "summary": "Current weather, forecast and air quality for any place (Open-Meteo, no account).",
+      "description": "Current weather, forecast and air quality for any place (Open-Meteo, no account).",
+      "author": "NerveDeck",
+      "tags": [
+        "Weather",
+        "Information"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/weather-v2.0.0/weather/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:52Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/weather/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/weather-v2.0.0/com.nervedeck.weather.ndplugin",
+            "sha256": "ed673b410fb320228d9fb51bd35f13f8675c749f58e816850b5950479a92c216",
+            "size": 8621190
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/weather-v2.0.0/com.nervedeck.weather.ndplugin",
+            "sha256": "ed673b410fb320228d9fb51bd35f13f8675c749f58e816850b5950479a92c216",
+            "size": 8621190
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/weather-v2.0.0/com.nervedeck.weather.ndplugin",
+            "sha256": "ed673b410fb320228d9fb51bd35f13f8675c749f58e816850b5950479a92c216",
+            "size": 8621190
+          }
+        }
+      },
+      "detail": "/plugins/weather.json"
+    },
+    {
+      "id": "clocks",
+      "uuid": "com.nervedeck.clocks",
+      "name": "Clocks",
+      "summary": "Clocks for any time zone, a countdown timer, a Pomodoro timer and a stopwatch.",
+      "description": "Clocks for any time zone, a countdown timer, a Pomodoro timer and a stopwatch.",
+      "author": "NerveDeck",
+      "tags": [
+        "Time",
+        "Productivity"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/clocks-v2.0.0/clocks/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:19Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/clocks/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
+            "sha256": "2b0c40d3183eebf85b864649c3ae5aedbf1aa455a5c587a3b1e773903168e37e",
+            "size": 4340588
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
+            "sha256": "2b0c40d3183eebf85b864649c3ae5aedbf1aa455a5c587a3b1e773903168e37e",
+            "size": 4340588
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
+            "sha256": "2b0c40d3183eebf85b864649c3ae5aedbf1aa455a5c587a3b1e773903168e37e",
+            "size": 4340588
+          }
+        }
+      },
+      "detail": "/plugins/clocks.json"
+    },
+    {
+      "id": "speedtest",
+      "uuid": "com.nervedeck.speedtest",
+      "name": "Speed Test",
+      "summary": "Test your internet speed from a key (Cloudflare's speed test servers) and watch the latency to any host.",
+      "description": "Test your internet speed from a key (Cloudflare's speed test servers) and watch the latency to any host.",
+      "author": "NerveDeck",
+      "tags": [
+        "Network",
+        "Information"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/speedtest-v2.0.0/speedtest/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:36Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/speedtest/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
+            "sha256": "e0f217624a20a2412aa386921c8ded267f0fc7ce3d5e1c5af082bf1d13a18f2e",
+            "size": 8532552
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
+            "sha256": "e0f217624a20a2412aa386921c8ded267f0fc7ce3d5e1c5af082bf1d13a18f2e",
+            "size": 8532552
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
+            "sha256": "e0f217624a20a2412aa386921c8ded267f0fc7ce3d5e1c5af082bf1d13a18f2e",
+            "size": 8532552
+          }
+        }
+      },
+      "detail": "/plugins/speedtest.json"
+    },
+    {
+      "id": "hardware-monitor",
+      "uuid": "com.nervedeck.hardware-monitor",
+      "name": "Hardware Monitor",
+      "summary": "Live CPU and GPU temperatures, fan speeds, power, GPU load and VRAM from your computer's sensors, on a key or a gauge.",
+      "description": "Live CPU and GPU temperatures, fan speeds, power, GPU load and VRAM from your computer's sensors, on a key or a gauge.",
+      "author": "NerveDeck",
+      "tags": [
+        "System",
+        "Monitoring"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/hardware-monitor-v2.0.0/hardware-monitor/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:51Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/hardware-monitor/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
+            "sha256": "6a852ea923b9cd1cdd521e1ec6d8299fe73acef0debe2a672bc0569d3c390c49",
+            "size": 4941344
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
+            "sha256": "6a852ea923b9cd1cdd521e1ec6d8299fe73acef0debe2a672bc0569d3c390c49",
+            "size": 4941344
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
+            "sha256": "6a852ea923b9cd1cdd521e1ec6d8299fe73acef0debe2a672bc0569d3c390c49",
+            "size": 4941344
+          }
+        }
+      },
+      "detail": "/plugins/hardware-monitor.json"
+    },
+    {
+      "id": "soundboard",
+      "uuid": "com.nervedeck.soundboard",
+      "name": "Soundboard",
+      "summary": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
+      "description": "Play sound files from a key to any output device, or two at once (your headphones and a virtual cable into your mic). Master volume dial; Soundpad on Windows.",
+      "author": "NerveDeck",
+      "tags": [
+        "Audio",
+        "Streaming"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/soundboard-v2.0.0/soundboard/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:07Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/soundboard/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
+            "sha256": "9c37846e141d437ae904c351bc28fe2fe53d955f2bed9443755327cc74bcf454",
+            "size": 7532380
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
+            "sha256": "9c37846e141d437ae904c351bc28fe2fe53d955f2bed9443755327cc74bcf454",
+            "size": 7532380
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
+            "sha256": "9c37846e141d437ae904c351bc28fe2fe53d955f2bed9443755327cc74bcf454",
+            "size": 7532380
+          }
+        }
+      },
+      "detail": "/plugins/soundboard.json"
+    },
+    {
+      "id": "apple-music",
+      "uuid": "com.nervedeck.apple-music",
+      "name": "Apple Music",
+      "summary": "Music app playback, shuffle, repeat, favorites, volume and playlists, with what is playing and its artwork.",
+      "description": "Music app playback, shuffle, repeat, favorites, volume and playlists, with what is playing and its artwork.",
+      "author": "NerveDeck",
+      "tags": [
+        "Music",
+        "Media"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/apple-music-v2.0.0/apple-music/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:15Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/apple-music/readme.md",
+        "platforms": {
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/apple-music-v2.0.0/com.nervedeck.apple-music.ndplugin",
+            "sha256": "9498b096b14f4b5e8d69ac72ea629809b61203ee63444f87a11c0b1c2edd9527",
+            "size": 2935168
+          }
+        }
+      },
+      "detail": "/plugins/apple-music.json"
+    },
+    {
+      "id": "neovim",
+      "uuid": "com.nervedeck.neovim",
+      "name": "Neovim",
+      "summary": "Run Ex commands and Lua in Neovim, save all, switch buffers on a dial, toggle options and see the mode and file, over Neovim's own RPC API.",
+      "description": "Run Ex commands and Lua in Neovim, save all, switch buffers on a dial, toggle options and see the mode and file, over Neovim's own RPC API.",
+      "author": "NerveDeck",
+      "tags": [
+        "Developer tools",
+        "Editor"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/neovim-v2.0.0/neovim/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:12Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/neovim/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
+            "sha256": "bbaf615b03102b55cbacdc2ec64f695367343341de9ad98578d625c016312965",
+            "size": 6608456
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
+            "sha256": "bbaf615b03102b55cbacdc2ec64f695367343341de9ad98578d625c016312965",
+            "size": 6608456
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
+            "sha256": "bbaf615b03102b55cbacdc2ec64f695367343341de9ad98578d625c016312965",
+            "size": 6608456
+          }
+        }
+      },
+      "detail": "/plugins/neovim.json"
+    },
+    {
+      "id": "wled",
+      "uuid": "com.nervedeck.wled",
+      "name": "WLED",
+      "summary": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
+      "description": "LED strips and matrices running WLED: power, brightness, presets, effects with speed and intensity, palettes, color and segments.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "Smart home"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/wled-v2.0.0/wled/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:57Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/wled/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
+            "sha256": "8bb858e634f7c16eb3e4b329348acdb965e8d3d4a8b43fbbe3429e670d942369",
+            "size": 8779715
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
+            "sha256": "8bb858e634f7c16eb3e4b329348acdb965e8d3d4a8b43fbbe3429e670d942369",
+            "size": 8779715
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
+            "sha256": "8bb858e634f7c16eb3e4b329348acdb965e8d3d4a8b43fbbe3429e670d942369",
+            "size": 8779715
+          }
+        }
+      },
+      "detail": "/plugins/wled.json"
+    },
+    {
+      "id": "lifx",
+      "uuid": "com.nervedeck.lifx",
+      "name": "LIFX",
+      "summary": "LIFX bulbs, strips and panels on your network: power, brightness, white temperature, hue, saturation and color. No account needed.",
+      "description": "LIFX bulbs, strips and panels on your network: power, brightness, white temperature, hue, saturation and color. No account needed.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "Smart home"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/lifx-v2.0.0/lifx/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:59Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/lifx/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/lifx-v2.0.0/com.nervedeck.lifx.ndplugin",
+            "sha256": "3a13c93f88a6c1250f78550bdcfae9d1244f807c013017abde868c03fb8a1281",
+            "size": 4903161
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/lifx-v2.0.0/com.nervedeck.lifx.ndplugin",
+            "sha256": "3a13c93f88a6c1250f78550bdcfae9d1244f807c013017abde868c03fb8a1281",
+            "size": 4903161
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/lifx-v2.0.0/com.nervedeck.lifx.ndplugin",
+            "sha256": "3a13c93f88a6c1250f78550bdcfae9d1244f807c013017abde868c03fb8a1281",
+            "size": 4903161
+          }
+        }
+      },
+      "detail": "/plugins/lifx.json"
+    },
+    {
+      "id": "toolbox",
+      "uuid": "com.nervedeck.toolbox",
+      "name": "Toolbox",
+      "summary": "Counters on a key or a dial (kept across restarts), dice, a coin flip, a random pick from your own list and a tally that writes each press to a file.",
+      "description": "Counters on a key or a dial (kept across restarts), dice, a coin flip, a random pick from your own list and a tally that writes each press to a file.",
+      "author": "NerveDeck",
+      "tags": [
+        "Productivity",
+        "Utilities"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/toolbox-v2.0.0/toolbox/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:44Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/toolbox/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/toolbox-v2.0.0/com.nervedeck.toolbox.ndplugin",
+            "sha256": "05366741f389fdb9f6480e89ef5efc35daed4c04a3facd64d637cd5650815266",
+            "size": 5593364
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/toolbox-v2.0.0/com.nervedeck.toolbox.ndplugin",
+            "sha256": "05366741f389fdb9f6480e89ef5efc35daed4c04a3facd64d637cd5650815266",
+            "size": 5593364
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/toolbox-v2.0.0/com.nervedeck.toolbox.ndplugin",
+            "sha256": "05366741f389fdb9f6480e89ef5efc35daed4c04a3facd64d637cd5650815266",
+            "size": 5593364
+          }
+        }
+      },
+      "detail": "/plugins/toolbox.json"
+    },
+    {
+      "id": "text-to-speech",
+      "uuid": "com.nervedeck.text-to-speech",
+      "name": "Text to Speech",
+      "summary": "Read the selected text, the clipboard or your own text aloud with your computer's voices. Stop it, pick the voice, and set rate and volume on dials.",
+      "description": "Read the selected text, the clipboard or your own text aloud with your computer's voices. Stop it, pick the voice, and set rate and volume on dials.",
+      "author": "NerveDeck",
+      "tags": [
+        "Accessibility",
+        "Productivity"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/text-to-speech-v2.0.0/text-to-speech/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:40Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/text-to-speech/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
+            "sha256": "a7581b9da7794d40127eca241e9e08627382d9b273a80f2f852be14f5519db98",
+            "size": 6599278
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
+            "sha256": "a7581b9da7794d40127eca241e9e08627382d9b273a80f2f852be14f5519db98",
+            "size": 6599278
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
+            "sha256": "a7581b9da7794d40127eca241e9e08627382d9b273a80f2f852be14f5519db98",
+            "size": 6599278
+          }
+        }
+      },
+      "detail": "/plugins/text-to-speech.json"
+    },
+    {
+      "id": "finance",
+      "uuid": "com.nervedeck.finance",
+      "name": "Finance",
+      "summary": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
+      "description": "Crypto, stock, ETF, index and forex prices with change and sparkline: ticker keys, a watchlist wheel and a watchlist dial. No account needed.",
+      "author": "NerveDeck",
+      "tags": [
+        "Finance",
+        "Information"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/finance-v2.0.0/finance/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:31:38Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/finance/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
+            "sha256": "020de3f74c3d3011aea0fd5dbcb9e730a88a06a09a176cc29e1be0681d310147",
+            "size": 8694381
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
+            "sha256": "020de3f74c3d3011aea0fd5dbcb9e730a88a06a09a176cc29e1be0681d310147",
+            "size": 8694381
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
+            "sha256": "020de3f74c3d3011aea0fd5dbcb9e730a88a06a09a176cc29e1be0681d310147",
+            "size": 8694381
+          }
+        }
+      },
+      "detail": "/plugins/finance.json"
+    },
+    {
+      "id": "midi",
+      "uuid": "com.nervedeck.midi",
+      "name": "MIDI",
+      "summary": "Send MIDI notes, control changes, program changes and raw messages to any MIDI port, turn a CC on a dial, and show incoming CCs and notes on a key.",
+      "description": "Send MIDI notes, control changes, program changes and raw messages to any MIDI port, turn a CC on a dial, and show incoming CCs and notes on a key.",
+      "author": "NerveDeck",
+      "tags": [
+        "Music",
+        "Audio"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/midi-v2.0.0/midi/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:59Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/midi/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
+            "sha256": "cbfe666839be50e18b1c5af959ed9517f7e2963787dba3e6b193a7cc795872dd",
+            "size": 5034681
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
+            "sha256": "cbfe666839be50e18b1c5af959ed9517f7e2963787dba3e6b193a7cc795872dd",
+            "size": 5034681
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
+            "sha256": "cbfe666839be50e18b1c5af959ed9517f7e2963787dba3e6b193a7cc795872dd",
+            "size": 5034681
+          }
+        }
+      },
+      "detail": "/plugins/midi.json"
+    },
+    {
+      "id": "daw-mackie",
+      "uuid": "com.nervedeck.daw-mackie",
+      "name": "DAW Control (Mackie)",
+      "summary": "Control your DAW as a Mackie Control surface: transport, jog wheel, faders, V-Pots, banks, mute / solo / record arm / select, with the DAW's LEDs, fader positions, track names and time display.",
+      "description": "Control your DAW as a Mackie Control surface: transport, jog wheel, faders, V-Pots, banks, mute / solo / record arm / select, with the DAW's LEDs, fader positions, track names and time display.",
+      "author": "NerveDeck",
+      "tags": [
+        "Music",
+        "Audio"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/daw-mackie-v2.0.0/daw-mackie/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:30:55Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/daw-mackie/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
+            "sha256": "dd2c8ef7eee300ebdb62d71e5bdf83151e5309a56d5933a84baaf1b9202e331e",
+            "size": 4975881
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
+            "sha256": "dd2c8ef7eee300ebdb62d71e5bdf83151e5309a56d5933a84baaf1b9202e331e",
+            "size": 4975881
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
+            "sha256": "dd2c8ef7eee300ebdb62d71e5bdf83151e5309a56d5933a84baaf1b9202e331e",
+            "size": 4975881
+          }
+        }
+      },
+      "detail": "/plugins/daw-mackie.json"
+    },
+    {
+      "id": "openrgb",
+      "uuid": "com.nervedeck.openrgb",
+      "name": "OpenRGB",
+      "summary": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
+      "description": "RGB lighting through OpenRGB: load profiles, set a colour on every device or one, and a brightness dial.",
+      "author": "NerveDeck",
+      "tags": [
+        "Lighting",
+        "RGB"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/openrgb-v2.0.0/openrgb/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:31Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/openrgb/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/openrgb-v2.0.0/com.nervedeck.openrgb.ndplugin",
+            "sha256": "91c67cfb2ea07a803b5aca90b9cc0d7a67981ec34e89d12ea2811d3e9aeb4bac",
+            "size": 4928711
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/openrgb-v2.0.0/com.nervedeck.openrgb.ndplugin",
+            "sha256": "91c67cfb2ea07a803b5aca90b9cc0d7a67981ec34e89d12ea2811d3e9aeb4bac",
+            "size": 4928711
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/openrgb-v2.0.0/com.nervedeck.openrgb.ndplugin",
+            "sha256": "91c67cfb2ea07a803b5aca90b9cc0d7a67981ec34e89d12ea2811d3e9aeb4bac",
+            "size": 4928711
+          }
+        }
+      },
+      "detail": "/plugins/openrgb.json"
+    },
+    {
+      "id": "usb-camera",
+      "uuid": "com.nervedeck.usb-camera",
+      "name": "USB Camera",
+      "summary": "Webcam controls: brightness, contrast, white balance, exposure, focus, zoom, pan and tilt, for every control the camera supports.",
+      "description": "Webcam controls: brightness, contrast, white balance, exposure, focus, zoom, pan and tilt, for every control the camera supports.",
+      "author": "NerveDeck",
+      "tags": [
+        "Streaming",
+        "Camera"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/usb-camera-v2.0.0/usb-camera/icons/plugin.png",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "2.0.0",
+        "released": "2026-12-04T09:32:47Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/usb-camera/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/usb-camera-v2.0.0/com.nervedeck.usb-camera.ndplugin",
+            "sha256": "f2030d3aafbcdeb99e6f2cff44a0c5985a3e5ac632a21d39e9ebfcdce88724df",
+            "size": 3373077
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/usb-camera-v2.0.0/com.nervedeck.usb-camera.ndplugin",
+            "sha256": "f2030d3aafbcdeb99e6f2cff44a0c5985a3e5ac632a21d39e9ebfcdce88724df",
+            "size": 3373077
+          }
+        }
+      },
+      "detail": "/plugins/usb-camera.json"
+    },
+    {
+      "id": "sd-devices",
+      "uuid": "com.nervedeck.sd-devices",
+      "name": "sd-devices",
+      "summary": "Use this vendor's deck devices: their keys, display strips and dials.",
+      "description": "Use this vendor's deck devices: their keys, display strips and dials.",
+      "author": "NerveDeck",
+      "tags": [
+        "Hardware"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/sd-devices-v0.1.0/sd-devices/icons/app-icon.svg",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "0.1.0",
+        "released": "2026-12-04T09:30:46Z",
+        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/sd-devices/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",
+            "sha256": "54ecba51fceead39a7fd4d6286872911055dcc7d7b2a4d77ad266d1d91cea8aa",
+            "size": 8314210
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",
+            "sha256": "54ecba51fceead39a7fd4d6286872911055dcc7d7b2a4d77ad266d1d91cea8aa",
+            "size": 8314210
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",
+            "sha256": "54ecba51fceead39a7fd4d6286872911055dcc7d7b2a4d77ad266d1d91cea8aa",
+            "size": 8314210
+          }
+        }
+      },
+      "detail": "/plugins/sd-devices.json"
+    }
+  ]
 }

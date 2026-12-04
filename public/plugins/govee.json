@@ -1,0 +1,98 @@
+{
+  "id": "govee",
+  "name": "Govee",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:47Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/govee/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
+        "sha256": "db41febc9869e9e441f66ca94770fe679b478071ec94c93be5bc907d0a15332e",
+        "size": 8860603
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
+        "sha256": "db41febc9869e9e441f66ca94770fe679b478071ec94c93be5bc907d0a15332e",
+        "size": 8860603
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
+        "sha256": "db41febc9869e9e441f66ca94770fe679b478071ec94c93be5bc907d0a15332e",
+        "size": 8860603
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "govee-v2.0.0",
+      "released": "2026-12-04T09:31:47Z"
+    }
+  ],
+  "actions": {
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "power": {
+      "type": "key",
+      "label": "Power",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "scene": {
+      "type": "key",
+      "label": "Scene (API key)",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "set-brightness": {
+      "type": "key",
+      "label": "Set Brightness",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "set-color": {
+      "type": "key",
+      "label": "Set Color",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "temperature-dial": {
+      "type": "dial",
+      "label": "Color Temperature",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

@@ -1,0 +1,148 @@
+{
+  "id": "wled",
+  "name": "WLED",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:57Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/wled/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
+        "sha256": "8bb858e634f7c16eb3e4b329348acdb965e8d3d4a8b43fbbe3429e670d942369",
+        "size": 8779715
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
+        "sha256": "8bb858e634f7c16eb3e4b329348acdb965e8d3d4a8b43fbbe3429e670d942369",
+        "size": 8779715
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
+        "sha256": "8bb858e634f7c16eb3e4b329348acdb965e8d3d4a8b43fbbe3429e670d942369",
+        "size": 8779715
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "wled-v2.0.0",
+      "released": "2026-12-04T09:32:57Z"
+    }
+  ],
+  "actions": {
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Brightness",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "effect": {
+      "type": "key",
+      "label": "Effect",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "effect-index-dial": {
+      "type": "dial",
+      "label": "Effect Index",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "intensity-dial": {
+      "type": "dial",
+      "label": "Effect Intensity",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "palette": {
+      "type": "key",
+      "label": "Palette",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "power": {
+      "type": "key",
+      "label": "Power",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "preset": {
+      "type": "key",
+      "label": "Preset",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "select-segment": {
+      "type": "key",
+      "label": "Select Segment",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "set-brightness": {
+      "type": "key",
+      "label": "Set Brightness",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "set-color": {
+      "type": "key",
+      "label": "Set Color",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "speed-dial": {
+      "type": "dial",
+      "label": "Effect Speed",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

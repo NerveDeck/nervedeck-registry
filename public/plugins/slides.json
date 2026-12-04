@@ -1,0 +1,118 @@
+{
+  "id": "slides",
+  "name": "Slides",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:11Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/slides/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
+        "sha256": "758b247d4386323c8b9c969ce7d1ba053e5b5f088043fc80920f6e20f8610198",
+        "size": 4906924
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
+        "sha256": "758b247d4386323c8b9c969ce7d1ba053e5b5f088043fc80920f6e20f8610198",
+        "size": 4906924
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
+        "sha256": "758b247d4386323c8b9c969ce7d1ba053e5b5f088043fc80920f6e20f8610198",
+        "size": 4906924
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "slides-v2.0.0",
+      "released": "2026-12-04T09:31:11Z"
+    }
+  ],
+  "actions": {
+    "black": {
+      "type": "key",
+      "label": "Black Screen",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "counter": {
+      "type": "key",
+      "label": "Slide Counter",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "end": {
+      "type": "key",
+      "label": "End Slide Show",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "goto": {
+      "type": "key",
+      "label": "Go to Slide",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "next": {
+      "type": "key",
+      "label": "Next Slide",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "previous": {
+      "type": "key",
+      "label": "Previous Slide",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "start": {
+      "type": "key",
+      "label": "Start Slide Show",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "white": {
+      "type": "key",
+      "label": "White Screen",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

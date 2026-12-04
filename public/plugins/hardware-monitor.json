@@ -1,0 +1,68 @@
+{
+  "id": "hardware-monitor",
+  "name": "Hardware Monitor",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:51Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/hardware-monitor/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
+        "sha256": "6a852ea923b9cd1cdd521e1ec6d8299fe73acef0debe2a672bc0569d3c390c49",
+        "size": 4941344
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
+        "sha256": "6a852ea923b9cd1cdd521e1ec6d8299fe73acef0debe2a672bc0569d3c390c49",
+        "size": 4941344
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
+        "sha256": "6a852ea923b9cd1cdd521e1ec6d8299fe73acef0debe2a672bc0569d3c390c49",
+        "size": 4941344
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "hardware-monitor-v2.0.0",
+      "released": "2026-12-04T09:31:51Z"
+    }
+  ],
+  "actions": {
+    "gauge": {
+      "type": "key",
+      "label": "Sensor Gauge",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "pair": {
+      "type": "key",
+      "label": "Two Sensors",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "sensor": {
+      "type": "key",
+      "label": "Sensor",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "game-launcher",
+  "name": "Game Launcher",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:42Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/game-launcher/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
+        "sha256": "ef7c302abef7a5d440da428fbf51fd78c797a56652b351400e717597f28f24b3",
+        "size": 6074019
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
+        "sha256": "ef7c302abef7a5d440da428fbf51fd78c797a56652b351400e717597f28f24b3",
+        "size": 6074019
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
+        "sha256": "ef7c302abef7a5d440da428fbf51fd78c797a56652b351400e717597f28f24b3",
+        "size": 6074019
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "game-launcher-v2.0.0",
+      "released": "2026-12-04T09:31:42Z"
+    }
+  ],
+  "actions": {
+    "close": {
+      "type": "key",
+      "label": "Close Game",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "launch": {
+      "type": "key",
+      "label": "Launch Game",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "open-page": {
+      "type": "key",
+      "label": "Open Launcher Page",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

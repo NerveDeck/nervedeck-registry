@@ -1,0 +1,108 @@
+{
+  "id": "docker",
+  "name": "Docker",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:23Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/docker/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
+        "sha256": "8a038e2938f43e937674a0a57986f3f2f49de09b1a05ea484cd6357673f09577",
+        "size": 4942706
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
+        "sha256": "8a038e2938f43e937674a0a57986f3f2f49de09b1a05ea484cd6357673f09577",
+        "size": 4942706
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
+        "sha256": "8a038e2938f43e937674a0a57986f3f2f49de09b1a05ea484cd6357673f09577",
+        "size": 4942706
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "docker-v2.0.0",
+      "released": "2026-12-04T09:31:23Z"
+    }
+  ],
+  "actions": {
+    "container": {
+      "type": "key",
+      "label": "Start / Stop Container",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "project": {
+      "type": "key",
+      "label": "Start / Stop Compose Project",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "restart": {
+      "type": "key",
+      "label": "Restart Container",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "running-count": {
+      "type": "key",
+      "label": "Running Containers",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "start": {
+      "type": "key",
+      "label": "Start Container",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "status": {
+      "type": "key",
+      "label": "Container Status",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stop": {
+      "type": "key",
+      "label": "Stop Container",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

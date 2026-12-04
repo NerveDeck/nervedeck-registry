@@ -1,0 +1,37 @@
+{
+  "id": "sd-devices",
+  "name": "sd-devices",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "0.1.0",
+    "released": "2026-12-04T09:30:46Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/sd-devices/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",
+        "sha256": "54ecba51fceead39a7fd4d6286872911055dcc7d7b2a4d77ad266d1d91cea8aa",
+        "size": 8314210
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",
+        "sha256": "54ecba51fceead39a7fd4d6286872911055dcc7d7b2a4d77ad266d1d91cea8aa",
+        "size": 8314210
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",
+        "sha256": "54ecba51fceead39a7fd4d6286872911055dcc7d7b2a4d77ad266d1d91cea8aa",
+        "size": 8314210
+      }
+    }
+  },
+  "changelog": "- First version: the Stream Deck + as a NerveDeck device. Its 8 keys, its display strip (one section per\n  dial) and its 4 dials get a profile type drawn like the device in the editor, and the keys and strip\n  show what NerveDeck resolves (title, icon, state). Written from the vendor's public HID documentation\n  and tested against a virtual device; not yet tried on real hardware.\n- Every model of the vendor's HID documentation: Stream Deck (15 keys), XL, Neo, Mini, + and + XL. The\n  layouts are named after the models (`StreamDeckPlus`, ...). Only the + has been tried, on the virtual\n  device.",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "tag": "sd-devices-v0.1.0",
+      "released": "2026-12-04T09:30:46Z"
+    }
+  ],
+  "actions": {},
+  "companions": []
+}

@@ -1,0 +1,98 @@
+{
+  "id": "coding-agents",
+  "name": "Coding Agents",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:50Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/coding-agents/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
+        "sha256": "94a8dfbe9bcb0ab119c467487c655d06499f7aea12bc68d6b77aa1d01bab47a8",
+        "size": 9791798
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
+        "sha256": "94a8dfbe9bcb0ab119c467487c655d06499f7aea12bc68d6b77aa1d01bab47a8",
+        "size": 9791798
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
+        "sha256": "94a8dfbe9bcb0ab119c467487c655d06499f7aea12bc68d6b77aa1d01bab47a8",
+        "size": 9791798
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Connect the agents with the button in an action's settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "coding-agents-v2.0.0",
+      "released": "2026-12-04T09:30:50Z"
+    }
+  ],
+  "actions": {
+    "approve": {
+      "type": "key",
+      "label": "Approve",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "attention": {
+      "type": "key",
+      "label": "Needs Me",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "claude-limits": {
+      "type": "key",
+      "label": "Claude Limits",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "codex-limits": {
+      "type": "key",
+      "label": "Codex Limits",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "deny": {
+      "type": "key",
+      "label": "Deny",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "status": {
+      "type": "key",
+      "label": "Agent Status",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

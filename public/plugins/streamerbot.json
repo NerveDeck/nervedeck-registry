@@ -1,0 +1,52 @@
+{
+  "id": "streamerbot",
+  "name": "Streamer.bot",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:30Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/streamerbot/readme.md",
+    "platforms": {
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamerbot-v2.0.0/com.nervedeck.streamerbot.ndplugin",
+        "sha256": "62c3beb407efc9117d56b69a9acffe0b6bd064e628cc83fb14f53c9f70be0c1f",
+        "size": 1045007
+      }
+    }
+  },
+  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "streamerbot-v2.0.0",
+      "released": "2026-12-04T09:30:30Z"
+    }
+  ],
+  "actions": {
+    "code-trigger": {
+      "type": "key",
+      "label": "Run Code Trigger",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "global": {
+      "type": "key",
+      "label": "Global Variable",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "run-action": {
+      "type": "key",
+      "label": "Run Action",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

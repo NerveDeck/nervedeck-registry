@@ -1,0 +1,100 @@
+{
+  "id": "voicemeeter",
+  "name": "Voicemeeter",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:02Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemeeter/readme.md",
+    "platforms": {
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemeeter-v2.0.0/com.nervedeck.voicemeeter.ndplugin",
+        "sha256": "85548ec1857e9df2c53fe5ece1b10946c24c1b6eba1d6be05e1d79df42aecbdf",
+        "size": 890527
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "voicemeeter-v2.0.0",
+      "released": "2026-12-04T09:31:02Z"
+    }
+  ],
+  "actions": {
+    "bus-gain-dial": {
+      "type": "dial",
+      "label": "Bus Gain",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "bus-mute": {
+      "type": "key",
+      "label": "Bus Mute",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "load-config": {
+      "type": "key",
+      "label": "Load Configuration",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "macro": {
+      "type": "key",
+      "label": "Macro Button",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "restart-engine": {
+      "type": "key",
+      "label": "Restart Audio Engine",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "route": {
+      "type": "key",
+      "label": "Strip Routing",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "show": {
+      "type": "key",
+      "label": "Show Voicemeeter",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "strip-gain-dial": {
+      "type": "dial",
+      "label": "Strip Gain",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    },
+    "strip-mute": {
+      "type": "key",
+      "label": "Strip Mute",
+      "icon": null,
+      "platforms": [
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

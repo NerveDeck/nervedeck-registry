@@ -1,0 +1,58 @@
+{
+  "id": "speedtest",
+  "name": "Speed Test",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:36Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/speedtest/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
+        "sha256": "e0f217624a20a2412aa386921c8ded267f0fc7ce3d5e1c5af082bf1d13a18f2e",
+        "size": 8532552
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
+        "sha256": "e0f217624a20a2412aa386921c8ded267f0fc7ce3d5e1c5af082bf1d13a18f2e",
+        "size": 8532552
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
+        "sha256": "e0f217624a20a2412aa386921c8ded267f0fc7ce3d5e1c5af082bf1d13a18f2e",
+        "size": 8532552
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "speedtest-v2.0.0",
+      "released": "2026-12-04T09:32:36Z"
+    }
+  ],
+  "actions": {
+    "latency": {
+      "type": "key",
+      "label": "Latency",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "speed-test": {
+      "type": "key",
+      "label": "Speed Test",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "clocks",
+  "name": "Clocks",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:19Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/clocks/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
+        "sha256": "2b0c40d3183eebf85b864649c3ae5aedbf1aa455a5c587a3b1e773903168e37e",
+        "size": 4340588
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
+        "sha256": "2b0c40d3183eebf85b864649c3ae5aedbf1aa455a5c587a3b1e773903168e37e",
+        "size": 4340588
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
+        "sha256": "2b0c40d3183eebf85b864649c3ae5aedbf1aa455a5c587a3b1e773903168e37e",
+        "size": 4340588
+      }
+    }
+  },
+  "changelog": "- A Stream Deck contract plugin (keys and dials) built on nervedeck-sdk: runs in NerveDeck and Stream Deck.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "clocks-v2.0.0",
+      "released": "2026-12-04T09:31:19Z"
+    }
+  ],
+  "actions": {
+    "clock": {
+      "type": "key",
+      "label": "Clock",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "timer": {
+      "type": "key",
+      "label": "Countdown Timer",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "pomodoro": {
+      "type": "key",
+      "label": "Pomodoro",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "pomodoro-control": {
+      "type": "key",
+      "label": "Pomodoro Skip / Reset",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stopwatch": {
+      "type": "key",
+      "label": "Stopwatch",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

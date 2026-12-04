@@ -1,0 +1,100 @@
+{
+  "id": "apple-music",
+  "name": "Apple Music",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:15Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/apple-music/readme.md",
+    "platforms": {
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/apple-music-v2.0.0/com.nervedeck.apple-music.ndplugin",
+        "sha256": "9498b096b14f4b5e8d69ac72ea629809b61203ee63444f87a11c0b1c2edd9527",
+        "size": 2935168
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "apple-music-v2.0.0",
+      "released": "2026-12-04T09:31:15Z"
+    }
+  ],
+  "actions": {
+    "favorite": {
+      "type": "key",
+      "label": "Favorite Track",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "next": {
+      "type": "key",
+      "label": "Next Track",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "now-playing": {
+      "type": "key",
+      "label": "Now Playing",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "play-pause": {
+      "type": "key",
+      "label": "Play / Pause",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "play-playlist": {
+      "type": "key",
+      "label": "Play Playlist",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "previous": {
+      "type": "key",
+      "label": "Previous Track",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "repeat": {
+      "type": "key",
+      "label": "Repeat",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "shuffle": {
+      "type": "key",
+      "label": "Shuffle",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    },
+    "volume-dial": {
+      "type": "dial",
+      "label": "Music Volume",
+      "icon": null,
+      "platforms": [
+        "macos"
+      ]
+    }
+  },
+  "companions": []
+}

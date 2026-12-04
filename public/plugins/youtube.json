@@ -1,0 +1,68 @@
+{
+  "id": "youtube",
+  "name": "YouTube",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:27Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/youtube/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v2.0.0/com.nervedeck.youtube.ndplugin",
+        "sha256": "9cd44cc68cb54282e024b690f61bb2bb62fef88d63f6e83573c033791993a7ab",
+        "size": 8785220
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v2.0.0/com.nervedeck.youtube.ndplugin",
+        "sha256": "9cd44cc68cb54282e024b690f61bb2bb62fef88d63f6e83573c033791993a7ab",
+        "size": 8785220
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v2.0.0/com.nervedeck.youtube.ndplugin",
+        "sha256": "9cd44cc68cb54282e024b690f61bb2bb62fef88d63f6e83573c033791993a7ab",
+        "size": 8785220
+      }
+    }
+  },
+  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "youtube-v2.0.0",
+      "released": "2026-12-04T09:30:27Z"
+    }
+  ],
+  "actions": {
+    "channel-stats": {
+      "type": "key",
+      "label": "Channel Stats",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "dashboard": {
+      "type": "key",
+      "label": "Live Dashboard",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "viewers": {
+      "type": "key",
+      "label": "Viewers",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

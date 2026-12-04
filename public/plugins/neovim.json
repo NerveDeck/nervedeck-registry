@@ -1,0 +1,98 @@
+{
+  "id": "neovim",
+  "name": "Neovim",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:12Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/neovim/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
+        "sha256": "bbaf615b03102b55cbacdc2ec64f695367343341de9ad98578d625c016312965",
+        "size": 6608456
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
+        "sha256": "bbaf615b03102b55cbacdc2ec64f695367343341de9ad98578d625c016312965",
+        "size": 6608456
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
+        "sha256": "bbaf615b03102b55cbacdc2ec64f695367343341de9ad98578d625c016312965",
+        "size": 6608456
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "neovim-v2.0.0",
+      "released": "2026-12-04T09:32:12Z"
+    }
+  ],
+  "actions": {
+    "buffers-dial": {
+      "type": "dial",
+      "label": "Switch Buffer",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "command": {
+      "type": "key",
+      "label": "Run Command",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "lua": {
+      "type": "key",
+      "label": "Run Lua",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "save-all": {
+      "type": "key",
+      "label": "Save All",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "status": {
+      "type": "key",
+      "label": "Mode and File",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "toggle-option": {
+      "type": "key",
+      "label": "Toggle Option",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

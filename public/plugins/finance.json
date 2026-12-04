@@ -1,0 +1,58 @@
+{
+  "id": "finance",
+  "name": "Finance",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:31:38Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/finance/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
+        "sha256": "020de3f74c3d3011aea0fd5dbcb9e730a88a06a09a176cc29e1be0681d310147",
+        "size": 8694381
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
+        "sha256": "020de3f74c3d3011aea0fd5dbcb9e730a88a06a09a176cc29e1be0681d310147",
+        "size": 8694381
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
+        "sha256": "020de3f74c3d3011aea0fd5dbcb9e730a88a06a09a176cc29e1be0681d310147",
+        "size": 8694381
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin with the released actions and settings. Wheel actions return when dynamic actions are supported.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "finance-v2.0.0",
+      "released": "2026-12-04T09:31:38Z"
+    }
+  ],
+  "actions": {
+    "ticker": {
+      "type": "key",
+      "label": "Ticker",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "watchlist-position-dial": {
+      "type": "dial",
+      "label": "Watchlist Position",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

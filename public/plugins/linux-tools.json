@@ -1,0 +1,516 @@
+{
+  "id": "linux-tools",
+  "name": "Linux Tools",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:32:04Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/linux-tools/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.0/com.nervedeck.linux-tools.ndplugin",
+        "sha256": "15f1369632f249d6b4cc9558637fd0f9c936e8e6b2b1344facd0fe8387d89914",
+        "size": 4177718
+      }
+    }
+  },
+  "changelog": "- A Stream Deck plugin: every released action as a key or a dial, with the same settings in its property inspector.\n- Sliders are the dials. Wheel actions return when dynamic actions are supported. Text Snippet pastes with its own virtual keyboard.",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "linux-tools-v2.0.0",
+      "released": "2026-12-04T09:32:04Z"
+    }
+  ],
+  "actions": {
+    "app-launcher": {
+      "type": "key",
+      "label": "Applications",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "app-volume-dial": {
+      "type": "dial",
+      "label": "App Volume",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "app-volume-down": {
+      "type": "key",
+      "label": "App Volume Down",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "app-volume-up": {
+      "type": "key",
+      "label": "App Volume Up",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "brightness-dial": {
+      "type": "dial",
+      "label": "Display Brightness",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "center-window": {
+      "type": "key",
+      "label": "Center Window",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "close-window": {
+      "type": "key",
+      "label": "Close Window",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "custom-position": {
+      "type": "key",
+      "label": "Custom Position",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "desktop-close": {
+      "type": "key",
+      "label": "Close Desktop",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "desktop-new": {
+      "type": "key",
+      "label": "New Desktop",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "desktop-next": {
+      "type": "key",
+      "label": "Next Desktop",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "desktop-previous": {
+      "type": "key",
+      "label": "Previous Desktop",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "device-mute": {
+      "type": "key",
+      "label": "Mute Device",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "device-volume-dial": {
+      "type": "dial",
+      "label": "Device Volume",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "emoji-panel": {
+      "type": "key",
+      "label": "Emoji Picker (Plasma)",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "file-manager": {
+      "type": "key",
+      "label": "Files",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "fill-display": {
+      "type": "key",
+      "label": "Fill Display",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "lock-screen": {
+      "type": "key",
+      "label": "Lock Screen",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "maximize": {
+      "type": "key",
+      "label": "Maximize",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "minimize": {
+      "type": "key",
+      "label": "Minimize",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-app-window": {
+      "type": "key",
+      "label": "Move App Window",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-bottom-half": {
+      "type": "key",
+      "label": "Move Bottom Half",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-bottom-left": {
+      "type": "key",
+      "label": "Move Bottom Left",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-bottom-right": {
+      "type": "key",
+      "label": "Move Bottom Right",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-center-third": {
+      "type": "key",
+      "label": "Move Center Third",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-left-half": {
+      "type": "key",
+      "label": "Move Left Half",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-left-third": {
+      "type": "key",
+      "label": "Move Left Third",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-next-monitor": {
+      "type": "key",
+      "label": "Move to Next Monitor",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-right-half": {
+      "type": "key",
+      "label": "Move Right Half",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-right-third": {
+      "type": "key",
+      "label": "Move Right Third",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-top-half": {
+      "type": "key",
+      "label": "Move Top Half",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-top-left": {
+      "type": "key",
+      "label": "Move Top Left",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "move-top-right": {
+      "type": "key",
+      "label": "Move Top Right",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "open-settings": {
+      "type": "key",
+      "label": "System Settings",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "overview": {
+      "type": "key",
+      "label": "Overview",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "ping": {
+      "type": "key",
+      "label": "Ping",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "power-profile": {
+      "type": "key",
+      "label": "Power Profile",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "present-windows": {
+      "type": "key",
+      "label": "Present Windows",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "push-to-talk": {
+      "type": "key",
+      "label": "Push to Talk",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "radio-toggle": {
+      "type": "key",
+      "label": "Wi-Fi / Bluetooth",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "restore": {
+      "type": "key",
+      "label": "Restore",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "screen-snip": {
+      "type": "key",
+      "label": "Screenshot",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "search": {
+      "type": "key",
+      "label": "Search",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "send-to-back": {
+      "type": "key",
+      "label": "Send to Back",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "set-app-volume": {
+      "type": "key",
+      "label": "Set App Volume",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "set-audio-device": {
+      "type": "key",
+      "label": "Set Audio Device",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "set-brightness": {
+      "type": "key",
+      "label": "Set Display Brightness",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "set-opacity": {
+      "type": "key",
+      "label": "Set Opacity (Plasma)",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "show-desktop": {
+      "type": "key",
+      "label": "Show Desktop (Plasma)",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "sleep-display": {
+      "type": "key",
+      "label": "Turn Off Display (Plasma)",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "system-monitor": {
+      "type": "key",
+      "label": "System Monitor",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "system-stats": {
+      "type": "key",
+      "label": "System Stats",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "text-snippet": {
+      "type": "key",
+      "label": "Text Snippet",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-always-on-top": {
+      "type": "key",
+      "label": "Always on Top",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-app-mute": {
+      "type": "key",
+      "label": "Mute App",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-audio-device": {
+      "type": "key",
+      "label": "Toggle Audio Device",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-borderless": {
+      "type": "key",
+      "label": "Toggle Borderless (Plasma)",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-fullscreen": {
+      "type": "key",
+      "label": "Full Screen",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-max-restore": {
+      "type": "key",
+      "label": "Maximize / Restore",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-mic-mute": {
+      "type": "key",
+      "label": "Mute Microphone",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    },
+    "toggle-transparency": {
+      "type": "key",
+      "label": "Toggle Transparency (Plasma)",
+      "icon": null,
+      "platforms": [
+        "linux"
+      ]
+    }
+  },
+  "companions": []
+}

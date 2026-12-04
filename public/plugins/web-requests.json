@@ -1,0 +1,68 @@
+{
+  "id": "web-requests",
+  "name": "Web Requests",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:17Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/web-requests/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
+        "sha256": "6e64817c182099d629fdadbb95ef9a1db7625bdb8ae8cc1acb2548c6e8ed1da5",
+        "size": 10284319
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
+        "sha256": "6e64817c182099d629fdadbb95ef9a1db7625bdb8ae8cc1acb2548c6e8ed1da5",
+        "size": 10284319
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
+        "sha256": "6e64817c182099d629fdadbb95ef9a1db7625bdb8ae8cc1acb2548c6e8ed1da5",
+        "size": 10284319
+      }
+    }
+  },
+  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "web-requests-v2.0.0",
+      "released": "2026-12-04T09:30:17Z"
+    }
+  ],
+  "actions": {
+    "request": {
+      "type": "key",
+      "label": "HTTP Request",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "toggle": {
+      "type": "key",
+      "label": "HTTP Toggle",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "value": {
+      "type": "key",
+      "label": "Show Value",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}

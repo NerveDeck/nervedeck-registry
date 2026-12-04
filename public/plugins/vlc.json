@@ -1,0 +1,148 @@
+{
+  "id": "vlc",
+  "name": "VLC",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "2.0.0",
+    "released": "2026-12-04T09:30:41Z",
+    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/vlc/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
+        "sha256": "ffdd8f1f8a96c42411bb8d4b4676a165d1c891665930847010009ba322710d13",
+        "size": 8569492
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
+        "sha256": "ffdd8f1f8a96c42411bb8d4b4676a165d1c891665930847010009ba322710d13",
+        "size": 8569492
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
+        "sha256": "ffdd8f1f8a96c42411bb8d4b4676a165d1c891665930847010009ba322710d13",
+        "size": 8569492
+      }
+    }
+  },
+  "changelog": "- A proper app icon in the Plugins store and sidebar (`icons/app-icon.svg`).",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "tag": "vlc-v2.0.0",
+      "released": "2026-12-04T09:30:41Z"
+    }
+  ],
+  "actions": {
+    "fullscreen": {
+      "type": "key",
+      "label": "Fullscreen",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "next": {
+      "type": "key",
+      "label": "Next",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "open-url": {
+      "type": "key",
+      "label": "Open Stream / URL",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "play-pause": {
+      "type": "key",
+      "label": "Play / Pause",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "playback-status": {
+      "type": "key",
+      "label": "Playback Status",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "previous": {
+      "type": "key",
+      "label": "Previous",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "seek-backward": {
+      "type": "key",
+      "label": "Seek Back 10s",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "seek-forward": {
+      "type": "key",
+      "label": "Seek Forward 10s",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "stop": {
+      "type": "key",
+      "label": "Stop",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "volume-down": {
+      "type": "key",
+      "label": "Volume Down",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    },
+    "volume-up": {
+      "type": "key",
+      "label": "Volume Up",
+      "icon": null,
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ]
+    }
+  },
+  "companions": []
+}
