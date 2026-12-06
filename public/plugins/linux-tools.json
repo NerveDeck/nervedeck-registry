@@ -3,19 +3,24 @@
   "name": "Linux Tools",
   "repository": "https://github.com/NerveDeck/nervedeck-plugins",
   "latest": {
-    "version": "2.0.0",
-    "released": "2026-12-04T09:32:04Z",
+    "version": "2.0.1",
+    "released": "2026-12-06T17:59:34Z",
     "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/linux-tools/readme.md",
     "platforms": {
       "linux": {
-        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.0/com.nervedeck.linux-tools.ndplugin",
-        "sha256": "15f1369632f249d6b4cc9558637fd0f9c936e8e6b2b1344facd0fe8387d89914",
-        "size": 4177718
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.1/com.nervedeck.linux-tools.ndplugin",
+        "sha256": "c5cb5de39e30f6a22dace514287bda46364fb24894caa16cf525fa0e258e535f",
+        "size": 2858534
       }
     }
   },
-  "changelog": "- A Stream Deck plugin: every released action as a key or a dial, with the same settings in its property inspector.\n- Sliders are the dials. Wheel actions return when dynamic actions are supported. Text Snippet pastes with its own virtual keyboard.",
+  "changelog": "- App Volume (dial) and Mute App name the app they act on: the focused app's name for Current Window, the picked app otherwise. The dial shows \"Muted\" while muted and a dash when nothing is playing.\n- Device Volume (dial) names its device (\"Output\" / \"Microphone\" for the default) and shows \"Muted\".\n- Display Brightness (dial) names the display when one is picked.",
   "versions": [
+    {
+      "version": "2.0.1",
+      "tag": "linux-tools-v2.0.1",
+      "released": "2026-12-06T17:59:34Z"
+    },
     {
       "version": "2.0.0",
       "tag": "linux-tools-v2.0.0",

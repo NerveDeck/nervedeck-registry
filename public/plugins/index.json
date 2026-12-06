@@ -51,20 +51,20 @@
         "Linux",
         "Automation"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/linux-tools-v2.0.0/linux-tools/icons/plugin.png",
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/linux-tools-v2.0.1/linux-tools/icons/plugin.png",
       "firstParty": true,
       "featured": true,
       "repository": "https://github.com/NerveDeck/nervedeck-plugins",
       "companions": [],
       "latest": {
-        "version": "2.0.0",
-        "released": "2026-12-04T09:32:04Z",
+        "version": "2.0.1",
+        "released": "2026-12-06T17:59:34Z",
         "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/linux-tools/readme.md",
         "platforms": {
           "linux": {
-            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.0/com.nervedeck.linux-tools.ndplugin",
-            "sha256": "15f1369632f249d6b4cc9558637fd0f9c936e8e6b2b1344facd0fe8387d89914",
-            "size": 4177718
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.1/com.nervedeck.linux-tools.ndplugin",
+            "sha256": "c5cb5de39e30f6a22dace514287bda46364fb24894caa16cf525fa0e258e535f",
+            "size": 2858534
           }
         }
       },
