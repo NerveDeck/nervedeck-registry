@@ -48,10 +48,4 @@ npm run catalog   # uses `gh auth token`
 ## App updates and downloads
 
 Not here. The app's release files and update manifests are in R2 and served by the website
-(`nervedeck-website`, `/updates/*` and `/download/*`). This site never touches R2.
-
-## New domain
-
-Add the new host to `routes` in `wrangler.jsonc` and keep the old one while shipped apps call it. Then change
-`SITE` in `scripts/build.mjs`, `THEMES_BASE` in the app, `APP_SITE_URL` on the website and the plugins repo's
-`NERVEDECK_GOOGLE_TOKEN_URL` variable.
+(`nervedeck-website`, `/updates/*` and `/download/*`). This site never touches R2
