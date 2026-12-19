@@ -5,7 +5,7 @@
   "latest": {
     "version": "2.0.0",
     "released": "2026-12-04T09:32:52Z",
-    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/weather/readme.md",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/weather/readme.md",
     "platforms": {
       "linux": {
         "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/weather-v2.0.0/com.nervedeck.weather.ndplugin",

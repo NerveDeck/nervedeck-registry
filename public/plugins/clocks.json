@@ -5,7 +5,7 @@
   "latest": {
     "version": "2.0.0",
     "released": "2026-12-04T09:31:19Z",
-    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/clocks/readme.md",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/clocks/readme.md",
     "platforms": {
       "linux": {
         "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",

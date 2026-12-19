@@ -1,13 +1,14 @@
-# Builds the catalog (scripts/build.mjs) and commits public/; the push is the deploy (Cloudflare builds
-# this Worker on every push to master). Runs when a plugin or the themes release (repository_dispatch),
-# when the catalog sources change on master, nightly (to pick up a missed dispatch) and by hand.
+# Builds the catalog (scripts/build.mjs), commits public/ and publishes it with GitHub Pages
+# (https://nervedeck.github.io/nervedeck-registry). Runs when a plugin or the themes release
+# (repository_dispatch), when the catalog sources or public/ change on master, nightly (to pick up a
+# missed dispatch) and by hand.
 name: catalog
 on:
   repository_dispatch:
     types: [plugin-released, theme-released]
   push:
     branches: [master]
-    paths: ["catalog/**", "scripts/build.mjs", ".github/workflows/catalog.yml"]
+    paths: ["catalog/**", "public/**", "scripts/build.mjs", ".github/workflows/catalog.yml"]
   pull_request:
     paths: ["catalog/**", "scripts/build.mjs", ".github/workflows/catalog.yml"]
   schedule:
@@ -52,3 +53,19 @@ jobs:
           if git diff --cached --quiet; then echo "No change."; exit 0; fi
           git commit -m "Catalog: ${{ github.event_name }}${{ github.event.action && format(' {0}', github.event.action) || '' }}"
           git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
