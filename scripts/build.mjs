@@ -1,4 +1,4 @@
-// Catalog builder: the static output the Worker serves.
+// Catalog builder: the static files GitHub Pages serves (https://nervedeck.github.io/nervedeck-registry).
 //   public/plugins/index.json          one entry per plugin in catalog/plugins/*.toml
 //   public/plugins/<id>.json           its actions, changelog and versions
 //   public/plugins/<id>/readme.md
@@ -14,7 +14,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { dirname, join } from "node:path";
 import { parse as parseToml } from "smol-toml";
 
-const SITE = "https://app.nervedeck.harshalkudale.com";
+const SITE = "https://nervedeck.github.io/nervedeck-registry";
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || execFileSync("gh", ["auth", "token"]).toString().trim();
 const warn = (msg) => console.warn(`::warning::${msg}`);
 

@@ -5,7 +5,7 @@
   "latest": {
     "version": "2.0.1",
     "released": "2026-12-06T17:59:34Z",
-    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/linux-tools/readme.md",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/linux-tools/readme.md",
     "platforms": {
       "linux": {
         "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.1/com.nervedeck.linux-tools.ndplugin",

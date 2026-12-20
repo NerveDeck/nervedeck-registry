@@ -1,34 +1,23 @@
-# NerveDeck app site
+# NerveDeck registry
 
-What the desktop app and plugins call, at https://app.nervedeck.harshalkudale.com. A plain Cloudflare
-Worker with static assets, kept apart from the landing/payments site (`nervedeck-website`) so registry
-updates never redeploy checkout or licensing.
+The plugin and theme registries the NerveDeck app reads. They are static files, published with GitHub
+Pages at **https://nervedeck.github.io/nervedeck-registry**. There is no server and no account.
 
 | Path | What |
 |---|---|
 | `/plugins/index.json` | Plugin catalog: one entry per plugin, its latest release |
 | `/plugins/<id>.json`, `/plugins/<id>/readme.md` | A plugin's actions, changelog, versions and readme |
 | `/themes/registry.json` | Themes for the overlay and the phone deck |
-| `POST /api/google/token` | OAuth token form (`authorization_code` with PKCE, or `refresh_token`) → Google tokens for the YouTube plugin; holds the client secret |
 
-## Develop and deploy
-
-```bash
-npm install
-cp .dev.vars.example .dev.vars   # local secrets
-npm run dev
-npx wrangler secret put GOOGLE_CLIENT_SECRET
-npm run deploy
-```
-
-The Google OAuth client (Desktop app, id in `wrangler.jsonc`) is used only with
-`http://127.0.0.1:47812/callback`.
+Bundles (`.ndplugin`) and theme zips stay on the GitHub releases of
+[nervedeck-plugins](https://github.com/NerveDeck/nervedeck-plugins) and
+[nervedeck-themes](https://github.com/NerveDeck/nervedeck-themes); the catalog only points at them, with
+each file's SHA-256 from GitHub.
 
 ## Catalog
 
-This repo maintains the plugin and theme registries. `catalog/` holds the sources, `scripts/build.mjs`
-reads their GitHub releases and writes `public/`, and `.github/workflows/catalog.yml` runs it and
-commits; the push redeploys. Bundles and theme zips stay on the GitHub releases.
+`catalog/` holds the sources, `scripts/build.mjs` reads their GitHub releases and writes `public/`, and
+`.github/workflows/catalog.yml` runs it, commits and deploys `public/` to Pages.
 
 | Source | What |
 |---|---|
@@ -36,16 +25,19 @@ commits; the push redeploys. Bundles and theme zips stay on the GitHub releases.
 | `catalog/themes.toml` | The theme repo (its latest release's `registry.json`). |
 
 A companion is not listed here: the plugin that needs it points to it (`<id>/companions.json` in its repo).
-The build runs on a `plugin-released` / `theme-released` dispatch (a GitHub App set up as
-`CATALOG_APP_ID`), on pushes to `catalog/`, nightly and by hand.
+The build runs on a `plugin-released` / `theme-released` dispatch (sent with a GitHub App set up as
+`CATALOG_APP_ID` in the plugin and theme repos), on pushes to `catalog/` or `public/`, nightly and by hand.
 
 ```bash
 npm ci
-npm run catalog   # uses `gh auth token`
+npm run catalog   # uses GH_TOKEN, or `gh auth token`
 ```
-
 
 ## App updates and downloads
 
-Not here. The app's release files and update manifests are in R2 and served by the website
-(`nervedeck-website`, `/updates/*` and `/download/*`). This site never touches R2
+Not here: the app's releases are on [NerveDeck/nervedeck](https://github.com/NerveDeck/nervedeck/releases).
+
+## License
+
+GNU AGPL 3.0 or later, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Contributions go under the
+[CLA](https://github.com/NerveDeck/.github/blob/master/CLA.md).

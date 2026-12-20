@@ -5,7 +5,7 @@
   "latest": {
     "version": "2.0.0",
     "released": "2026-12-04T09:31:02Z",
-    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemeeter/readme.md",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/voicemeeter/readme.md",
     "platforms": {
       "windows": {
         "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemeeter-v2.0.0/com.nervedeck.voicemeeter.ndplugin",

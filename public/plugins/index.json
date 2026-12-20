@@ -19,7 +19,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:27Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/obs/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/obs/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/obs-v2.0.0/com.nervedeck.obs.ndplugin",
@@ -59,7 +59,7 @@
       "latest": {
         "version": "2.0.1",
         "released": "2026-12-06T17:59:34Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/linux-tools/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/linux-tools/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/linux-tools-v2.0.1/com.nervedeck.linux-tools.ndplugin",
@@ -89,7 +89,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:22Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/ytmusic/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/ytmusic/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/ytmusic-v2.0.0/com.nervedeck.ytmusic.ndplugin",
@@ -129,7 +129,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:18Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/now-playing/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/now-playing/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/now-playing-v2.0.0/com.nervedeck.now-playing.ndplugin",
@@ -169,7 +169,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:33Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/streamlabs/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/streamlabs/readme.md",
         "platforms": {
           "macos": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamlabs-v2.0.0/com.nervedeck.streamlabs.ndplugin",
@@ -204,7 +204,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:30Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/streamerbot/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/streamerbot/readme.md",
         "platforms": {
           "windows": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/streamerbot-v2.0.0/com.nervedeck.streamerbot.ndplugin",
@@ -234,7 +234,7 @@
       "latest": {
         "version": "3.0.0",
         "released": "2026-12-19T18:55:23Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/youtube/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/youtube/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v3.0.0/com.nervedeck.youtube.ndplugin",
@@ -274,7 +274,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:02Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemeeter/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/voicemeeter/readme.md",
         "platforms": {
           "windows": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemeeter-v2.0.0/com.nervedeck.voicemeeter.ndplugin",
@@ -304,7 +304,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:27Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/elgato-lights/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/elgato-lights/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/elgato-lights-v2.0.0/com.nervedeck.elgato-lights.ndplugin",
@@ -326,41 +326,6 @@
       "detail": "/plugins/elgato-lights.json"
     },
     {
-      "id": "voicemod",
-      "uuid": "com.nervedeck.voicemod",
-      "name": "Voicemod",
-      "summary": "Voicemod voices, voice changer, hear myself, background effects, mic mute and soundboard.",
-      "description": "Voicemod voices, voice changer, hear myself, background effects, mic mute and soundboard.",
-      "author": "NerveDeck",
-      "tags": [
-        "Voice",
-        "Streaming"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/voicemod-v2.0.0/voicemod/icons/plugin.png",
-      "firstParty": true,
-      "featured": false,
-      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
-      "companions": [],
-      "latest": {
-        "version": "2.0.0",
-        "released": "2026-12-04T09:30:37Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/voicemod/readme.md",
-        "platforms": {
-          "macos": {
-            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemod-v2.0.0/com.nervedeck.voicemod.ndplugin",
-            "sha256": "17a71b385902ce00e6ee347b05c97ae17863aa877580ddd934ea83d34576d748",
-            "size": 2633546
-          },
-          "windows": {
-            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/voicemod-v2.0.0/com.nervedeck.voicemod.ndplugin",
-            "sha256": "17a71b385902ce00e6ee347b05c97ae17863aa877580ddd934ea83d34576d748",
-            "size": 2633546
-          }
-        }
-      },
-      "detail": "/plugins/voicemod.json"
-    },
-    {
       "id": "hue",
       "uuid": "com.nervedeck.hue",
       "name": "Philips Hue",
@@ -379,7 +344,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:56Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/hue/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/hue/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hue-v2.0.0/com.nervedeck.hue.ndplugin",
@@ -419,7 +384,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:47Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/govee/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/govee/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/govee-v2.0.0/com.nervedeck.govee.ndplugin",
@@ -459,7 +424,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:08Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/nanoleaf/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/nanoleaf/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/nanoleaf-v2.0.0/com.nervedeck.nanoleaf.ndplugin",
@@ -499,7 +464,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:50Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/coding-agents/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/coding-agents/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/coding-agents-v2.0.0/com.nervedeck.coding-agents.ndplugin",
@@ -539,7 +504,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:42Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/game-launcher/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/game-launcher/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/game-launcher-v2.0.0/com.nervedeck.game-launcher.ndplugin",
@@ -579,7 +544,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:33Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/files/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/files/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/files-v2.0.0/com.nervedeck.files.ndplugin",
@@ -619,7 +584,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:17Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/web-requests/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/web-requests/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/web-requests-v2.0.0/com.nervedeck.web-requests.ndplugin",
@@ -659,7 +624,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:23Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/docker/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/docker/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/docker-v2.0.0/com.nervedeck.docker.ndplugin",
@@ -699,7 +664,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:11Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/slides/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/slides/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/slides-v2.0.0/com.nervedeck.slides.ndplugin",
@@ -739,7 +704,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:41Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/vlc/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/vlc/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/vlc-v2.0.0/com.nervedeck.vlc.ndplugin",
@@ -779,7 +744,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:52Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/weather/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/weather/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/weather-v2.0.0/com.nervedeck.weather.ndplugin",
@@ -819,7 +784,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:19Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/clocks/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/clocks/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/clocks-v2.0.0/com.nervedeck.clocks.ndplugin",
@@ -859,7 +824,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:36Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/speedtest/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/speedtest/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/speedtest-v2.0.0/com.nervedeck.speedtest.ndplugin",
@@ -899,7 +864,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:51Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/hardware-monitor/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/hardware-monitor/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/hardware-monitor-v2.0.0/com.nervedeck.hardware-monitor.ndplugin",
@@ -939,7 +904,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:07Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/soundboard/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/soundboard/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/soundboard-v2.0.0/com.nervedeck.soundboard.ndplugin",
@@ -979,7 +944,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:15Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/apple-music/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/apple-music/readme.md",
         "platforms": {
           "macos": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/apple-music-v2.0.0/com.nervedeck.apple-music.ndplugin",
@@ -1009,7 +974,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:12Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/neovim/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/neovim/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/neovim-v2.0.0/com.nervedeck.neovim.ndplugin",
@@ -1049,7 +1014,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:57Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/wled/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/wled/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/wled-v2.0.0/com.nervedeck.wled.ndplugin",
@@ -1089,7 +1054,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:59Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/lifx/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/lifx/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/lifx-v2.0.0/com.nervedeck.lifx.ndplugin",
@@ -1129,7 +1094,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:44Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/toolbox/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/toolbox/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/toolbox-v2.0.0/com.nervedeck.toolbox.ndplugin",
@@ -1169,7 +1134,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:40Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/text-to-speech/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/text-to-speech/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/text-to-speech-v2.0.0/com.nervedeck.text-to-speech.ndplugin",
@@ -1209,7 +1174,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:31:38Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/finance/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/finance/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/finance-v2.0.0/com.nervedeck.finance.ndplugin",
@@ -1249,7 +1214,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:59Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/midi/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/midi/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/midi-v2.0.0/com.nervedeck.midi.ndplugin",
@@ -1289,7 +1254,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:30:55Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/daw-mackie/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/daw-mackie/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/daw-mackie-v2.0.0/com.nervedeck.daw-mackie.ndplugin",
@@ -1329,7 +1294,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:31Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/openrgb/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/openrgb/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/openrgb-v2.0.0/com.nervedeck.openrgb.ndplugin",
@@ -1369,7 +1334,7 @@
       "latest": {
         "version": "2.0.0",
         "released": "2026-12-04T09:32:47Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/usb-camera/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/usb-camera/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/usb-camera-v2.0.0/com.nervedeck.usb-camera.ndplugin",
@@ -1403,7 +1368,7 @@
       "latest": {
         "version": "0.1.0",
         "released": "2026-12-04T09:30:46Z",
-        "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/sd-devices/readme.md",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/sd-devices/readme.md",
         "platforms": {
           "linux": {
             "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/sd-devices-v0.1.0/com.nervedeck.sd-devices.ndplugin",

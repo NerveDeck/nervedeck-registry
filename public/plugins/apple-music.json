@@ -5,7 +5,7 @@
   "latest": {
     "version": "2.0.0",
     "released": "2026-12-04T09:31:15Z",
-    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/apple-music/readme.md",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/apple-music/readme.md",
     "platforms": {
       "macos": {
         "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/apple-music-v2.0.0/com.nervedeck.apple-music.ndplugin",

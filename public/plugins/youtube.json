@@ -5,7 +5,7 @@
   "latest": {
     "version": "3.0.0",
     "released": "2026-12-19T18:55:23Z",
-    "readmeUrl": "https://app.nervedeck.harshalkudale.com/plugins/youtube/readme.md",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/youtube/readme.md",
     "platforms": {
       "linux": {
         "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/youtube-v3.0.0/com.nervedeck.youtube.ndplugin",
