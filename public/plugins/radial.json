@@ -1,0 +1,37 @@
+{
+  "id": "radial",
+  "name": "Radial Menu",
+  "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+  "latest": {
+    "version": "0.1.1",
+    "released": "2026-12-27T17:33:40Z",
+    "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/radial/readme.md",
+    "platforms": {
+      "linux": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/radial-v0.1.1/com.nervedeck.radial.ndplugin",
+        "sha256": "80a8b597b29d76a043caade6439ba9bc9c1c88e0e7cc2b4be77fed2fb8277b9a",
+        "size": 13637963
+      },
+      "macos": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/radial-v0.1.1/com.nervedeck.radial.ndplugin",
+        "sha256": "80a8b597b29d76a043caade6439ba9bc9c1c88e0e7cc2b4be77fed2fb8277b9a",
+        "size": 13637963
+      },
+      "windows": {
+        "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/radial-v0.1.1/com.nervedeck.radial.ndplugin",
+        "sha256": "80a8b597b29d76a043caade6439ba9bc9c1c88e0e7cc2b4be77fed2fb8277b9a",
+        "size": 13637963
+      }
+    }
+  },
+  "changelog": "- First version. The menu that was part of NerveDeck until 0.6 is a plugin now: a ring of eight at the pointer,\n  opened with a shortcut (pressed or held), with folders, links to other profiles and dials. One dark look; the\n  themes of the old menu are gone.\n- The Linux package carries `gtk-layer-shell`, which the menu needs on Hyprland. Nothing has to be installed for it.",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "tag": "radial-v0.1.1",
+      "released": "2026-12-27T17:33:40Z"
+    }
+  ],
+  "actions": {},
+  "companions": []
+}

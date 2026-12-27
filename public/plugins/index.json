@@ -1351,6 +1351,46 @@
       "detail": "/plugins/usb-camera.json"
     },
     {
+      "id": "radial",
+      "uuid": "com.nervedeck.radial",
+      "name": "Radial Menu",
+      "summary": "A ring of actions at your mouse pointer, opened with a shortcut.",
+      "description": "A ring of actions at your mouse pointer, opened with a shortcut.",
+      "author": "NerveDeck",
+      "tags": [
+        "Productivity",
+        "Launcher"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/NerveDeck/nervedeck-plugins/radial-v0.1.1/radial/icons/app-icon.svg",
+      "firstParty": true,
+      "featured": false,
+      "repository": "https://github.com/NerveDeck/nervedeck-plugins",
+      "companions": [],
+      "latest": {
+        "version": "0.1.1",
+        "released": "2026-12-27T17:33:40Z",
+        "readmeUrl": "https://nervedeck.github.io/nervedeck-registry/plugins/radial/readme.md",
+        "platforms": {
+          "linux": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/radial-v0.1.1/com.nervedeck.radial.ndplugin",
+            "sha256": "80a8b597b29d76a043caade6439ba9bc9c1c88e0e7cc2b4be77fed2fb8277b9a",
+            "size": 13637963
+          },
+          "macos": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/radial-v0.1.1/com.nervedeck.radial.ndplugin",
+            "sha256": "80a8b597b29d76a043caade6439ba9bc9c1c88e0e7cc2b4be77fed2fb8277b9a",
+            "size": 13637963
+          },
+          "windows": {
+            "url": "https://github.com/NerveDeck/nervedeck-plugins/releases/download/radial-v0.1.1/com.nervedeck.radial.ndplugin",
+            "sha256": "80a8b597b29d76a043caade6439ba9bc9c1c88e0e7cc2b4be77fed2fb8277b9a",
+            "size": 13637963
+          }
+        }
+      },
+      "detail": "/plugins/radial.json"
+    },
+    {
       "id": "sd-devices",
       "uuid": "com.nervedeck.sd-devices",
       "name": "sd-devices",
