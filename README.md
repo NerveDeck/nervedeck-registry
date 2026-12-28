@@ -1,5 +1,11 @@
 # NerveDeck registry
 
+[![Catalog](https://github.com/NerveDeck/nervedeck-registry/actions/workflows/catalog.yml/badge.svg)](https://github.com/NerveDeck/nervedeck-registry/actions/workflows/catalog.yml)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/NerveDeck/nervedeck-registry?style=flat)](https://github.com/NerveDeck/nervedeck-registry/stargazers)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
+
 The plugin and theme registries the NerveDeck app reads. They are static files, published with GitHub
 Pages at **https://nervedeck.github.io/nervedeck-registry**. There is no server and no account.
 
@@ -36,13 +42,6 @@ npm run catalog   # uses GH_TOKEN, or `gh auth token`
 ## App updates and downloads
 
 Not here: the app's releases are on [NerveDeck/nervedeck](https://github.com/NerveDeck/nervedeck/releases).
-
-## Support
-
-If NerveDeck helps you, you can buy me a coffee on Ko-fi or sponsor the work on GitHub.
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
 
 ## License
 
